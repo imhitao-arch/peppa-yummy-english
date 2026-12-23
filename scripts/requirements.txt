@@ -1,0 +1,12 @@
+# Peppa Yummy English - Phase 1 数据预处理依赖
+# 安装命令: pip install -r scripts/requirements.txt
+
+# 字幕提取（首选）
+youtube-transcript-api>=0.6.2
+
+# 字幕提取备选（支持自动字幕下载与 VTT 解析）
+yt-dlp>=2024.10.0
+
+# 可选：大模型智能清洗与出题（按需取消注释并配置对应环境变量）
+# google-genai>=1.0.0   # 需设置 GEMINI_API_KEY
+# openai>=1.50.0        # 需设置 OPENAI_API_KEY

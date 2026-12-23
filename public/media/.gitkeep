@@ -1,0 +1,7 @@
+# 可选的本地降级 MP4 视频目录
+# 将对应剧集视频放到这里，例如：
+# - ep-pancakes.mp4
+# - ep-grandpa-orchard.mp4
+# - ep-picnic-meadow.mp4
+# - ep-pizza-shop.mp4
+# 在播放器切换到「本地 / CDN MP4」标签即可播放，也可在页面中直接选择手机/iPad里的视频文件。

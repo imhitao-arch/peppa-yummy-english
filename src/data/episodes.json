@@ -1,0 +1,3935 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-23T13:10:30+00:00",
+  "project": "Peppa Yummy English",
+  "episodes": [
+    {
+      "id": "ep-best-bites",
+      "order": 1,
+      "title": "Peppa's Best Bites: Food & Cooking Moments",
+      "titleZh": "美食总动员：佩奇美味合集",
+      "youtubeId": "7e1ZlxzmSmk",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7e1ZlxzmSmk",
+      "fallbackVideoUrl": "./media/ep-best-bites.mp4",
+      "seriesType": "channel_collection",
+      "seriesLabelZh": "官方美食专题",
+      "themeCategory": "cooking",
+      "coverEmoji": "🍽️",
+      "welcomeSpeech": "Welcome to Peppa's Best Bites! Let's enjoy yummy food and cooking moments!",
+      "summaryZh": "官方 Peppa's Best Bites 美食专题频道入口，汇总烹饪、烘焙、餐厅与水果的精彩英语片段！",
+      "durationSec": 32.8,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "佩奇美食城",
+        "nameEn": "Peppa's Best Bites",
+        "themeColor": "#FFE0EC",
+        "accentColor": "#FF6B9D",
+        "borderColor": "#E64A82",
+        "icon": "🍽️",
+        "sticker": {
+          "id": "sticker-golden-chef-hat",
+          "name": "金色小厨帽",
+          "emoji": "👨‍🍳"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Yummy Tasting Plate",
+        "titleZh": "搭配佩奇美食拼盘",
+        "steps": [
+          {
+            "id": "bread",
+            "labelEn": "bread",
+            "labelZh": "面包",
+            "emoji": "🍞",
+            "instructionEn": "Put some soft bread on the plate!"
+          },
+          {
+            "id": "cheese",
+            "labelEn": "cheese",
+            "labelZh": "奶酪",
+            "emoji": "🧀",
+            "instructionEn": "Add yummy yellow cheese!"
+          },
+          {
+            "id": "strawberry",
+            "labelEn": "strawberry",
+            "labelZh": "草莓",
+            "emoji": "🍓",
+            "instructionEn": "Put a sweet strawberry next to it!"
+          },
+          {
+            "id": "pancake",
+            "labelEn": "pancake",
+            "labelZh": "煎饼",
+            "emoji": "🥞",
+            "instructionEn": "Add a golden hot pancake!"
+          },
+          {
+            "id": "juice",
+            "labelEn": "juice",
+            "labelZh": "果汁",
+            "emoji": "🧃",
+            "instructionEn": "Pour a cup of apple juice!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-fruit",
+          "word": "fruit",
+          "variants": [
+            "fruit",
+            "fruits",
+            "fruity"
+          ],
+          "phonics": "fr-uit",
+          "phonetic": "/fruːt/",
+          "meaningZh": "水果",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Today we have soft bread, cheese, and fresh fruit.",
+          "exampleZh": "今天我们有松软的面包、奶酪和新鲜水果。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-cheese",
+          "word": "cheese",
+          "variants": [
+            "cheese"
+          ],
+          "phonics": "ch-ee-se",
+          "phonetic": "/tʃiːz/",
+          "meaningZh": "奶酪/芝士",
+          "category": "food",
+          "emoji": "🧀",
+          "cocoClass": "sandwich",
+          "exampleEn": "Today we have soft bread, cheese, and fresh fruit.",
+          "exampleZh": "今天我们有松软的面包、奶酪和新鲜水果。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-bread",
+          "word": "bread",
+          "variants": [
+            "bread"
+          ],
+          "phonics": "br-ead",
+          "phonetic": "/bred/",
+          "meaningZh": "面包",
+          "category": "food",
+          "emoji": "🍞",
+          "cocoClass": "sandwich",
+          "exampleEn": "Today we have soft bread, cheese, and fresh fruit.",
+          "exampleZh": "今天我们有松软的面包、奶酪和新鲜水果。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-strawberry",
+          "word": "strawberry",
+          "variants": [
+            "strawberry",
+            "strawberries"
+          ],
+          "phonics": "straw-ber-ry",
+          "phonetic": "/ˈstrɔːbəri/",
+          "meaningZh": "草莓",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Can I eat a sweet strawberry and a red apple?",
+          "exampleZh": "我可以吃一颗甜草莓和一个红苹果吗？",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-apple",
+          "word": "apple",
+          "variants": [
+            "apple",
+            "apples"
+          ],
+          "phonics": "ap-ple",
+          "phonetic": "/ˈæpəl/",
+          "meaningZh": "苹果",
+          "category": "fruit",
+          "emoji": "🍎",
+          "cocoClass": "apple",
+          "exampleEn": "Can I eat a sweet strawberry and a red apple?",
+          "exampleZh": "我可以吃一颗甜草莓和一个红苹果吗？",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-sandwich",
+          "word": "sandwich",
+          "variants": [
+            "sandwich",
+            "sandwiches"
+          ],
+          "phonics": "sand-wich",
+          "phonetic": "/ˈsænwɪdʒ/",
+          "meaningZh": "三明治",
+          "category": "food",
+          "emoji": "🥪",
+          "cocoClass": "sandwich",
+          "exampleEn": "Look! Here is a warm sandwich and hot pizza!",
+          "exampleZh": "看！这里还有热三明治和热腾腾的披萨！",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-pizza",
+          "word": "pizza",
+          "variants": [
+            "pizza",
+            "pizzas"
+          ],
+          "phonics": "piz-za",
+          "phonetic": "/ˈpiːtsə/",
+          "meaningZh": "披萨",
+          "category": "food",
+          "emoji": "🍕",
+          "cocoClass": "pizza",
+          "exampleEn": "Look! Here is a warm sandwich and hot pizza!",
+          "exampleZh": "看！这里还有热三明治和热腾腾的披萨！",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-chocolate",
+          "word": "chocolate",
+          "variants": [
+            "chocolate"
+          ],
+          "phonics": "choc-o-late",
+          "phonetic": "/ˈtʃɒklət/",
+          "meaningZh": "巧克力",
+          "category": "food",
+          "emoji": "🍫",
+          "cocoClass": "cake",
+          "exampleEn": "Let us share a slice of chocolate cake together!",
+          "exampleZh": "让我们一起分享一块巧克力蛋糕吧！",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-cake",
+          "word": "cake",
+          "variants": [
+            "cake",
+            "cakes"
+          ],
+          "phonics": "c-a-ke",
+          "phonetic": "/keɪk/",
+          "meaningZh": "蛋糕",
+          "category": "food",
+          "emoji": "🍰",
+          "cocoClass": "cake",
+          "exampleEn": "Let us share a slice of chocolate cake together!",
+          "exampleZh": "让我们一起分享一块巧克力蛋糕吧！",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-juice",
+          "word": "juice",
+          "variants": [
+            "juice"
+          ],
+          "phonics": "j-ui-ce",
+          "phonetic": "/dʒuːs/",
+          "meaningZh": "果汁",
+          "category": "drink",
+          "emoji": "🧃",
+          "cocoClass": "cup",
+          "exampleEn": "Pour some cold milk or apple juice in your cup.",
+          "exampleZh": "往杯子里倒一点冰牛奶或苹果汁吧。",
+          "timestamp": 20.9,
+          "sentenceId": "s-6"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Welcome to Peppa's Best Bites in our kitchen!",
+          "zh": "欢迎来到佩奇的厨房美食总动员！",
+          "start": 0.0,
+          "end": 3.8,
+          "keywords": [
+            "kitchen"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Today we have soft bread, cheese, and fresh fruit.",
+          "zh": "今天我们有松软的面包、奶酪和新鲜水果。",
+          "start": 4.1,
+          "end": 8.0,
+          "keywords": [
+            "fruit",
+            "cheese",
+            "bread"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Can I eat a sweet strawberry and a red apple?",
+          "zh": "我可以吃一颗甜草莓和一个红苹果吗？",
+          "start": 8.3,
+          "end": 12.2,
+          "keywords": [
+            "strawberry",
+            "sweet",
+            "apple",
+            "eat"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Look! Here is a warm sandwich and hot pizza!",
+          "zh": "看！这里还有热三明治和热腾腾的披萨！",
+          "start": 12.5,
+          "end": 16.4,
+          "keywords": [
+            "sandwich",
+            "pizza",
+            "hot"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Let us share a slice of chocolate cake together!",
+          "zh": "让我们一起分享一块巧克力蛋糕吧！",
+          "start": 16.7,
+          "end": 20.6,
+          "keywords": [
+            "chocolate",
+            "slice",
+            "share",
+            "cake"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Pour some cold milk or apple juice in your cup.",
+          "zh": "往杯子里倒一点冰牛奶或苹果汁吧。",
+          "start": 20.9,
+          "end": 24.8,
+          "keywords": [
+            "apple",
+            "juice",
+            "milk",
+            "cold",
+            "cup"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Yummy! Cooking makes a happy picnic day!",
+          "zh": "真好吃！做美食让每一天都像快乐野餐！",
+          "start": 25.1,
+          "end": 28.9,
+          "keywords": [
+            "picnic",
+            "yummy"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Hooray! Let us drink, eat, and share!",
+          "zh": "好耶！我们一起喝、一起吃、一起分享！",
+          "start": 29.2,
+          "end": 32.8,
+          "keywords": [
+            "drink",
+            "share",
+            "eat"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-best-bites-q1",
+          "targetWord": "fruit",
+          "promptEn": "Find the fruit!",
+          "promptZh": "听声音，找出「水果」！",
+          "audioText": "Give George a fruit!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "cheese",
+              "labelZh": "奶酪/芝士",
+              "emoji": "🧀",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "sandwich",
+              "labelZh": "三明治",
+              "emoji": "🥪",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-best-bites-q2",
+          "targetWord": "cheese",
+          "promptEn": "Find the cheese!",
+          "promptZh": "听声音，找出「奶酪/芝士」！",
+          "audioText": "Give George a cheese!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "bread",
+              "labelZh": "面包",
+              "emoji": "🍞",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "cheese",
+              "labelZh": "奶酪/芝士",
+              "emoji": "🧀",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "pizza",
+              "labelZh": "披萨",
+              "emoji": "🍕",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-best-bites-q3",
+          "targetWord": "bread",
+          "promptEn": "Find the bread!",
+          "promptZh": "听声音，找出「面包」！",
+          "audioText": "Give George a bread!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "bread",
+              "labelZh": "面包",
+              "emoji": "🍞",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "juice",
+              "labelZh": "果汁",
+              "emoji": "🧃",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "cake",
+              "labelZh": "蛋糕",
+              "emoji": "🍰",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-best-bites-q4",
+          "targetWord": "strawberry",
+          "promptEn": "Find the strawberry!",
+          "promptZh": "听声音，找出「草莓」！",
+          "audioText": "Give George a strawberry!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "chocolate",
+              "labelZh": "巧克力",
+              "emoji": "🍫",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "apple",
+              "labelZh": "苹果",
+              "emoji": "🍎",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-cooking-baking",
+      "order": 2,
+      "title": "Peppa Loves Cooking and Baking!",
+      "titleZh": "佩奇的厨房：烘焙煎饼与蛋糕",
+      "youtubeId": "XXuImwS7of8",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XXuImwS7of8",
+      "fallbackVideoUrl": "./media/ep-cooking-baking.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "烘焙烹饪合集",
+      "themeCategory": "cooking",
+      "coverEmoji": "🥞",
+      "welcomeSpeech": "Welcome to Peppa's kitchen! Let's bake cakes and flip yummy pancakes!",
+      "summaryZh": "包含做披萨、烤巧克力蛋糕、甩金色煎饼等经典厨房片段，轻松掌握核心烘焙动词！",
+      "durationSec": 32.5,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "佩奇的厨房",
+        "nameEn": "Cooking & Baking",
+        "themeColor": "#FFF0C2",
+        "accentColor": "#F59E0B",
+        "borderColor": "#D97706",
+        "icon": "🥞",
+        "sticker": {
+          "id": "sticker-golden-pancake",
+          "name": "金色煎饼",
+          "emoji": "🥞"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Make Yummy Pancakes",
+        "titleZh": "跟着佩奇做煎饼",
+        "steps": [
+          {
+            "id": "flour",
+            "labelEn": "flour",
+            "labelZh": "面粉",
+            "emoji": "🌾",
+            "instructionEn": "First, add some flour!"
+          },
+          {
+            "id": "egg",
+            "labelEn": "egg",
+            "labelZh": "鸡蛋",
+            "emoji": "🥚",
+            "instructionEn": "Next, crack an egg!"
+          },
+          {
+            "id": "milk",
+            "labelEn": "milk",
+            "labelZh": "牛奶",
+            "emoji": "🥛",
+            "instructionEn": "Now, pour the milk!"
+          },
+          {
+            "id": "mix",
+            "labelEn": "mix",
+            "labelZh": "搅拌",
+            "emoji": "🥣",
+            "instructionEn": "Mix, mix, mix the bowl!"
+          },
+          {
+            "id": "flip",
+            "labelEn": "flip",
+            "labelZh": "翻面",
+            "emoji": "🍳",
+            "instructionEn": "Flip the pancake up high!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-pancake",
+          "word": "pancake",
+          "variants": [
+            "pancake",
+            "pancakes"
+          ],
+          "phonics": "pan-cake",
+          "phonetic": "/ˈpænkeɪk/",
+          "meaningZh": "煎饼",
+          "category": "food",
+          "emoji": "🥞",
+          "cocoClass": "cake",
+          "exampleEn": "Hooray! It is pancake and cake day in the kitchen!",
+          "exampleZh": "好耶！今天是厨房里的煎饼和蛋糕日！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-cake",
+          "word": "cake",
+          "variants": [
+            "cake",
+            "cakes"
+          ],
+          "phonics": "c-a-ke",
+          "phonetic": "/keɪk/",
+          "meaningZh": "蛋糕",
+          "category": "food",
+          "emoji": "🍰",
+          "cocoClass": "cake",
+          "exampleEn": "Hooray! It is pancake and cake day in the kitchen!",
+          "exampleZh": "好耶！今天是厨房里的煎饼和蛋糕日！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-egg",
+          "word": "egg",
+          "variants": [
+            "egg",
+            "eggs"
+          ],
+          "phonics": "e-gg",
+          "phonetic": "/eɡ/",
+          "meaningZh": "鸡蛋",
+          "category": "food",
+          "emoji": "🥚",
+          "cocoClass": "bowl",
+          "exampleEn": "Crack an egg and pour in the milk!",
+          "exampleZh": "打一颗鸡蛋，再倒入牛奶！",
+          "timestamp": 8.2,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-chocolate",
+          "word": "chocolate",
+          "variants": [
+            "chocolate"
+          ],
+          "phonics": "choc-o-late",
+          "phonetic": "/ˈtʃɒklət/",
+          "meaningZh": "巧克力",
+          "category": "food",
+          "emoji": "🍫",
+          "cocoClass": "cake",
+          "exampleEn": "Now bake the chocolate cake in the hot oven.",
+          "exampleZh": "现在把巧克力蛋糕放进热烤箱里烘烤。",
+          "timestamp": 20.3,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-lemon",
+          "word": "lemon",
+          "variants": [
+            "lemon",
+            "lemons"
+          ],
+          "phonics": "lem-on",
+          "phonetic": "/ˈlemən/",
+          "meaningZh": "柠檬",
+          "category": "fruit",
+          "emoji": "🍋",
+          "cocoClass": "orange",
+          "exampleEn": "Add a squeeze of lemon and a little sweet sugar.",
+          "exampleZh": "挤一点柠檬汁，再撒一点甜甜的糖。",
+          "timestamp": 24.5,
+          "sentenceId": "s-7"
+        },
+        {
+          "id": "vocab-milk",
+          "word": "milk",
+          "variants": [
+            "milk"
+          ],
+          "phonics": "m-i-lk",
+          "phonetic": "/mɪlk/",
+          "meaningZh": "牛奶",
+          "category": "drink",
+          "emoji": "🥛",
+          "cocoClass": "cup",
+          "exampleEn": "Crack an egg and pour in the milk!",
+          "exampleZh": "打一颗鸡蛋，再倒入牛奶！",
+          "timestamp": 8.2,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-flour",
+          "word": "flour",
+          "variants": [
+            "flour"
+          ],
+          "phonics": "fl-our",
+          "phonetic": "/ˈflaʊə/",
+          "meaningZh": "面粉",
+          "category": "ingredient",
+          "emoji": "🌾",
+          "cocoClass": "bowl",
+          "exampleEn": "First, put the white flour into the big bowl.",
+          "exampleZh": "首先，把白白的面粉放进大碗里。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-dough",
+          "word": "dough",
+          "variants": [
+            "dough"
+          ],
+          "phonics": "d-ough",
+          "phonetic": "/dəʊ/",
+          "meaningZh": "面团",
+          "category": "ingredient",
+          "emoji": "🥟",
+          "cocoClass": "pizza",
+          "exampleEn": "Let us mix, mix, mix the smooth dough.",
+          "exampleZh": "让我们一起搅拌呀搅拌光滑的面糊。",
+          "timestamp": 12.2,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-sugar",
+          "word": "sugar",
+          "variants": [
+            "sugar"
+          ],
+          "phonics": "su-gar",
+          "phonetic": "/ˈʃʊɡə/",
+          "meaningZh": "糖",
+          "category": "ingredient",
+          "emoji": "🍬",
+          "cocoClass": "cup",
+          "exampleEn": "Add a squeeze of lemon and a little sweet sugar.",
+          "exampleZh": "挤一点柠檬汁，再撒一点甜甜的糖。",
+          "timestamp": 24.5,
+          "sentenceId": "s-7"
+        },
+        {
+          "id": "vocab-kitchen",
+          "word": "kitchen",
+          "variants": [
+            "kitchen"
+          ],
+          "phonics": "kit-chen",
+          "phonetic": "/ˈkɪtʃɪn/",
+          "meaningZh": "厨房",
+          "category": "kitchen",
+          "emoji": "👩‍🍳",
+          "cocoClass": "oven",
+          "exampleEn": "Hooray! It is pancake and cake day in the kitchen!",
+          "exampleZh": "好耶！今天是厨房里的煎饼和蛋糕日！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Hooray! It is pancake and cake day in the kitchen!",
+          "zh": "好耶！今天是厨房里的煎饼和蛋糕日！",
+          "start": 0.0,
+          "end": 3.8,
+          "keywords": [
+            "pancake",
+            "kitchen",
+            "cake"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "First, put the white flour into the big bowl.",
+          "zh": "首先，把白白的面粉放进大碗里。",
+          "start": 4.1,
+          "end": 7.9,
+          "keywords": [
+            "flour",
+            "bowl"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Crack an egg and pour in the milk!",
+          "zh": "打一颗鸡蛋，再倒入牛奶！",
+          "start": 8.2,
+          "end": 11.9,
+          "keywords": [
+            "egg",
+            "milk"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Let us mix, mix, mix the smooth dough.",
+          "zh": "让我们一起搅拌呀搅拌光滑的面糊。",
+          "start": 12.2,
+          "end": 15.8,
+          "keywords": [
+            "mix",
+            "dough"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Watch me flip the golden pancake up high!",
+          "zh": "看我把金黄色的煎饼高高甩起来翻面！",
+          "start": 16.1,
+          "end": 20.0,
+          "keywords": [
+            "pancake",
+            "flip"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Now bake the chocolate cake in the hot oven.",
+          "zh": "现在把巧克力蛋糕放进热烤箱里烘烤。",
+          "start": 20.3,
+          "end": 24.2,
+          "keywords": [
+            "chocolate",
+            "bake",
+            "cake",
+            "oven",
+            "hot"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Add a squeeze of lemon and a little sweet sugar.",
+          "zh": "挤一点柠檬汁，再撒一点甜甜的糖。",
+          "start": 24.5,
+          "end": 28.4,
+          "keywords": [
+            "sweet",
+            "lemon",
+            "sugar"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Mmm, yummy! Hot pancakes are the best!",
+          "zh": "嗯，真好吃！热腾腾的煎饼最棒啦！",
+          "start": 28.7,
+          "end": 32.5,
+          "keywords": [
+            "pancake",
+            "yummy",
+            "hot"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-cooking-baking-q1",
+          "targetWord": "pancake",
+          "promptEn": "Find the pancake!",
+          "promptZh": "听声音，找出「煎饼」！",
+          "audioText": "Give George a pancake!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "lemon",
+              "labelZh": "柠檬",
+              "emoji": "🍋",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "pancake",
+              "labelZh": "煎饼",
+              "emoji": "🥞",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "milk",
+              "labelZh": "牛奶",
+              "emoji": "🥛",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-cooking-baking-q2",
+          "targetWord": "cake",
+          "promptEn": "Find the cake!",
+          "promptZh": "听声音，找出「蛋糕」！",
+          "audioText": "Give George a cake!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "cake",
+              "labelZh": "蛋糕",
+              "emoji": "🍰",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "flour",
+              "labelZh": "面粉",
+              "emoji": "🌾",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "sugar",
+              "labelZh": "糖",
+              "emoji": "🍬",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-cooking-baking-q3",
+          "targetWord": "egg",
+          "promptEn": "Find the egg!",
+          "promptZh": "听声音，找出「鸡蛋」！",
+          "audioText": "Give George a egg!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "cake",
+              "labelZh": "蛋糕",
+              "emoji": "🍰",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "milk",
+              "labelZh": "牛奶",
+              "emoji": "🥛",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "egg",
+              "labelZh": "鸡蛋",
+              "emoji": "🥚",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-cooking-baking-q4",
+          "targetWord": "chocolate",
+          "promptEn": "Find the chocolate!",
+          "promptZh": "听声音，找出「巧克力」！",
+          "audioText": "Give George a chocolate!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "dough",
+              "labelZh": "面团",
+              "emoji": "🥟",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "pancake",
+              "labelZh": "煎饼",
+              "emoji": "🥞",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "chocolate",
+              "labelZh": "巧克力",
+              "emoji": "🍫",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-loves-fruit",
+      "order": 3,
+      "title": "Peppa Pig Loves Fruit",
+      "titleZh": "甜甜水果岛：黑莓与水果奶昔",
+      "youtubeId": "rsCychQ46LE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rsCychQ46LE",
+      "fallbackVideoUrl": "./media/ep-loves-fruit.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "水果专题合集",
+      "themeCategory": "fruit_veg",
+      "coverEmoji": "🍓",
+      "welcomeSpeech": "Hooray! Let's pick sweet strawberries, blackberries, and make a smoothie!",
+      "summaryZh": "一起认识黑莓、草莓、西瓜、樱桃和苹果，跟着佩奇打一杯酸甜好喝的水果奶昔！",
+      "durationSec": 33.2,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "甜甜水果岛",
+        "nameEn": "Peppa Loves Fruit",
+        "themeColor": "#FFDCE8",
+        "accentColor": "#EC4899",
+        "borderColor": "#DB2777",
+        "icon": "🍓",
+        "sticker": {
+          "id": "sticker-rainbow-fruit-cup",
+          "name": "彩虹水果杯",
+          "emoji": "🍓"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Blend a Berry Smoothie",
+        "titleZh": "制作莓果奶昔",
+        "steps": [
+          {
+            "id": "strawberry",
+            "labelEn": "strawberry",
+            "labelZh": "草莓",
+            "emoji": "🍓",
+            "instructionEn": "Add a red strawberry!"
+          },
+          {
+            "id": "blackberry",
+            "labelEn": "blackberry",
+            "labelZh": "黑莓",
+            "emoji": "🫐",
+            "instructionEn": "Drop in a sweet blackberry!"
+          },
+          {
+            "id": "banana",
+            "labelEn": "banana",
+            "labelZh": "香蕉",
+            "emoji": "🍌",
+            "instructionEn": "Add a yellow banana!"
+          },
+          {
+            "id": "milk",
+            "labelEn": "milk",
+            "labelZh": "牛奶",
+            "emoji": "🥛",
+            "instructionEn": "Pour in cold milk!"
+          },
+          {
+            "id": "mix",
+            "labelEn": "mix",
+            "labelZh": "搅拌",
+            "emoji": "🥤",
+            "instructionEn": "Blend the yummy smoothie!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-strawberry",
+          "word": "strawberry",
+          "variants": [
+            "strawberry",
+            "strawberries"
+          ],
+          "phonics": "straw-ber-ry",
+          "phonetic": "/ˈstrɔːbəri/",
+          "meaningZh": "草莓",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "I love sweet fruit! Let us pick a red strawberry!",
+          "exampleZh": "我爱甜水果！我们来摘一颗红草莓！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-fruit",
+          "word": "fruit",
+          "variants": [
+            "fruit",
+            "fruits",
+            "fruity"
+          ],
+          "phonics": "fr-uit",
+          "phonetic": "/fruːt/",
+          "meaningZh": "水果",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "I love sweet fruit! Let us pick a red strawberry!",
+          "exampleZh": "我爱甜水果！我们来摘一颗红草莓！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-blackberry",
+          "word": "blackberry",
+          "variants": [
+            "blackberry",
+            "blackberries"
+          ],
+          "phonics": "black-ber-ry",
+          "phonetic": "/ˈblækbəri/",
+          "meaningZh": "黑莓",
+          "category": "fruit",
+          "emoji": "🫐",
+          "cocoClass": "apple",
+          "exampleEn": "Look! Juicy blackberries are growing on the bush!",
+          "exampleZh": "看呀！灌木丛上长着多汁的黑莓呢！",
+          "timestamp": 4.2,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-watermelon",
+          "word": "watermelon",
+          "variants": [
+            "watermelon",
+            "watermelons"
+          ],
+          "phonics": "wa-ter-mel-on",
+          "phonetic": "/ˈwɔːtəmelən/",
+          "meaningZh": "西瓜",
+          "category": "fruit",
+          "emoji": "🍉",
+          "cocoClass": "apple",
+          "exampleEn": "Can we eat a big green watermelon today?",
+          "exampleZh": "今天我们可以吃大大的西瓜吗？",
+          "timestamp": 8.5,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-cherry",
+          "word": "cherry",
+          "variants": [
+            "cherry",
+            "cherries"
+          ],
+          "phonics": "cher-ry",
+          "phonetic": "/ˈtʃeri/",
+          "meaningZh": "樱桃",
+          "category": "fruit",
+          "emoji": "🍒",
+          "cocoClass": "apple",
+          "exampleEn": "Add a yellow banana and a shiny red cherry.",
+          "exampleZh": "加上一根黄香蕉和一颗亮晶晶的红樱桃。",
+          "timestamp": 12.6,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-banana",
+          "word": "banana",
+          "variants": [
+            "banana",
+            "bananas"
+          ],
+          "phonics": "ba-na-na",
+          "phonetic": "/bəˈnɑːnə/",
+          "meaningZh": "香蕉",
+          "category": "fruit",
+          "emoji": "🍌",
+          "cocoClass": "banana",
+          "exampleEn": "Add a yellow banana and a shiny red cherry.",
+          "exampleZh": "加上一根黄香蕉和一颗亮晶晶的红樱桃。",
+          "timestamp": 12.6,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-orange",
+          "word": "orange",
+          "variants": [
+            "orange",
+            "oranges"
+          ],
+          "phonics": "or-ange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaningZh": "橙子",
+          "category": "fruit",
+          "emoji": "🍊",
+          "cocoClass": "orange",
+          "exampleEn": "Don't forget a crunchy apple and a sweet orange.",
+          "exampleZh": "别忘了脆脆的苹果和甜甜的橙子。",
+          "timestamp": 16.9,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-apple",
+          "word": "apple",
+          "variants": [
+            "apple",
+            "apples"
+          ],
+          "phonics": "ap-ple",
+          "phonetic": "/ˈæpəl/",
+          "meaningZh": "苹果",
+          "category": "fruit",
+          "emoji": "🍎",
+          "cocoClass": "apple",
+          "exampleEn": "Don't forget a crunchy apple and a sweet orange.",
+          "exampleZh": "别忘了脆脆的苹果和甜甜的橙子。",
+          "timestamp": 16.9,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-grape",
+          "word": "grape",
+          "variants": [
+            "grape",
+            "grapes"
+          ],
+          "phonics": "gr-ape",
+          "phonetic": "/ɡreɪp/",
+          "meaningZh": "葡萄",
+          "category": "fruit",
+          "emoji": "🍇",
+          "cocoClass": "apple",
+          "exampleEn": "Wash the grapes clean and put them in the bowl.",
+          "exampleZh": "把葡萄洗干净，放进大碗里。",
+          "timestamp": 21.1,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-smoothie",
+          "word": "smoothie",
+          "variants": [
+            "smoothie",
+            "smoothies"
+          ],
+          "phonics": "smoo-thie",
+          "phonetic": "/ˈsmuːði/",
+          "meaningZh": "水果奶昔",
+          "category": "drink",
+          "emoji": "🥤",
+          "cocoClass": "cup",
+          "exampleEn": "Mix with cold milk to make a pink smoothie!",
+          "exampleZh": "和冰牛奶搅拌在一起做成粉红水果奶昔！",
+          "timestamp": 25.3,
+          "sentenceId": "s-7"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "I love sweet fruit! Let us pick a red strawberry!",
+          "zh": "我爱甜水果！我们来摘一颗红草莓！",
+          "start": 0.0,
+          "end": 3.9,
+          "keywords": [
+            "strawberry",
+            "pick",
+            "sweet",
+            "fruit"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Grandpa Pig",
+          "avatar": "👴",
+          "en": "Look! Juicy blackberries are growing on the bush!",
+          "zh": "看呀！灌木丛上长着多汁的黑莓呢！",
+          "start": 4.2,
+          "end": 8.2,
+          "keywords": [
+            "blackberry",
+            "grow"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Can we eat a big green watermelon today?",
+          "zh": "今天我们可以吃大大的西瓜吗？",
+          "start": 8.5,
+          "end": 12.3,
+          "keywords": [
+            "watermelon",
+            "eat"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Add a yellow banana and a shiny red cherry.",
+          "zh": "加上一根黄香蕉和一颗亮晶晶的红樱桃。",
+          "start": 12.6,
+          "end": 16.6,
+          "keywords": [
+            "cherry",
+            "banana"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Don't forget a crunchy apple and a sweet orange.",
+          "zh": "别忘了脆脆的苹果和甜甜的橙子。",
+          "start": 16.9,
+          "end": 20.8,
+          "keywords": [
+            "orange",
+            "crunchy",
+            "sweet",
+            "apple"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Wash the grapes clean and put them in the bowl.",
+          "zh": "把葡萄洗干净，放进大碗里。",
+          "start": 21.1,
+          "end": 25.0,
+          "keywords": [
+            "wash",
+            "grape",
+            "bowl"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Mix with cold milk to make a pink smoothie!",
+          "zh": "和冰牛奶搅拌在一起做成粉红水果奶昔！",
+          "start": 25.3,
+          "end": 29.3,
+          "keywords": [
+            "smoothie",
+            "mix",
+            "milk",
+            "cold"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Drink up! Fruit smoothies are so yummy!",
+          "zh": "快喝呀！水果奶昔太好喝啦！",
+          "start": 29.6,
+          "end": 33.2,
+          "keywords": [
+            "smoothie",
+            "drink",
+            "fruit",
+            "yummy"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-loves-fruit-q1",
+          "targetWord": "strawberry",
+          "promptEn": "Find the strawberry!",
+          "promptZh": "听声音，找出「草莓」！",
+          "audioText": "Give George a strawberry!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "grape",
+              "labelZh": "葡萄",
+              "emoji": "🍇",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "blackberry",
+              "labelZh": "黑莓",
+              "emoji": "🫐",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-loves-fruit-q2",
+          "targetWord": "fruit",
+          "promptEn": "Find the fruit!",
+          "promptZh": "听声音，找出「水果」！",
+          "audioText": "Give George a fruit!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "watermelon",
+              "labelZh": "西瓜",
+              "emoji": "🍉",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-loves-fruit-q3",
+          "targetWord": "blackberry",
+          "promptEn": "Find the blackberry!",
+          "promptZh": "听声音，找出「黑莓」！",
+          "audioText": "Give George a blackberry!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "blackberry",
+              "labelZh": "黑莓",
+              "emoji": "🫐",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "banana",
+              "labelZh": "香蕉",
+              "emoji": "🍌",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "cherry",
+              "labelZh": "樱桃",
+              "emoji": "🍒",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-loves-fruit-q4",
+          "targetWord": "watermelon",
+          "promptEn": "Find the watermelon!",
+          "promptZh": "听声音，找出「西瓜」！",
+          "audioText": "Give George a watermelon!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "watermelon",
+              "labelZh": "西瓜",
+              "emoji": "🍉",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "smoothie",
+              "labelZh": "水果奶昔",
+              "emoji": "🥤",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "grape",
+              "labelZh": "葡萄",
+              "emoji": "🍇",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-loves-veggies",
+      "order": 4,
+      "title": "Peppa Pig Loves Vegetables",
+      "titleZh": "健康蔬菜园：胡萝卜与青豆",
+      "youtubeId": "uZuCRHGxXes",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uZuCRHGxXes",
+      "fallbackVideoUrl": "./media/ep-loves-veggies.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "蔬菜专题合集",
+      "themeCategory": "fruit_veg",
+      "coverEmoji": "🥕",
+      "welcomeSpeech": "Crunch, crunch! Vegetables like carrots and peas make us strong!",
+      "summaryZh": "乔治最喜欢的恐龙沙拉！学会胡萝卜、西兰花、黄瓜、青豆和土豆等健康蔬菜词汇。",
+      "durationSec": 33.1,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "健康蔬菜园",
+        "nameEn": "Peppa Loves Veggies",
+        "themeColor": "#D6F5E3",
+        "accentColor": "#22C55E",
+        "borderColor": "#16A34A",
+        "icon": "🥕",
+        "sticker": {
+          "id": "sticker-dino-salad",
+          "name": "恐龙蔬菜碗",
+          "emoji": "🥦"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Dino Veggie Salad",
+        "titleZh": "做乔治的恐龙沙拉",
+        "steps": [
+          {
+            "id": "lettuce",
+            "labelEn": "lettuce",
+            "labelZh": "生菜",
+            "emoji": "🥬",
+            "instructionEn": "Start with green lettuce!"
+          },
+          {
+            "id": "carrot",
+            "labelEn": "carrot",
+            "labelZh": "胡萝卜",
+            "emoji": "🥕",
+            "instructionEn": "Add crunchy orange carrots!"
+          },
+          {
+            "id": "cucumber",
+            "labelEn": "cucumber",
+            "labelZh": "黄瓜",
+            "emoji": "🥒",
+            "instructionEn": "Slice a cool cucumber!"
+          },
+          {
+            "id": "pea",
+            "labelEn": "pea",
+            "labelZh": "青豆",
+            "emoji": "🫛",
+            "instructionEn": "Sprinkle little green peas!"
+          },
+          {
+            "id": "tomato",
+            "labelEn": "tomato",
+            "labelZh": "西红柿",
+            "emoji": "🍅",
+            "instructionEn": "Top with a red tomato!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-orange",
+          "word": "orange",
+          "variants": [
+            "orange",
+            "oranges"
+          ],
+          "phonics": "or-ange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaningZh": "橙子",
+          "category": "fruit",
+          "emoji": "🍊",
+          "cocoClass": "orange",
+          "exampleEn": "Look at this bright orange crunchy carrot!",
+          "exampleZh": "看这根亮橙色、脆脆的胡萝卜！",
+          "timestamp": 4.3,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-salad",
+          "word": "salad",
+          "variants": [
+            "salad",
+            "salads"
+          ],
+          "phonics": "sal-ad",
+          "phonetic": "/ˈsæləd/",
+          "meaningZh": "沙拉",
+          "category": "food",
+          "emoji": "🥗",
+          "cocoClass": "bowl",
+          "exampleEn": "Mix them all together for a crunchy salad!",
+          "exampleZh": "把它们拌在一起做一碗脆爽蔬菜沙拉！",
+          "timestamp": 25.3,
+          "sentenceId": "s-7"
+        },
+        {
+          "id": "vocab-vegetable",
+          "word": "vegetable",
+          "variants": [
+            "vegetable",
+            "vegetables",
+            "veggie",
+            "veggies"
+          ],
+          "phonics": "veg-e-ta-ble",
+          "phonetic": "/ˈvedʒtəbəl/",
+          "meaningZh": "蔬菜",
+          "category": "vegetable",
+          "emoji": "🥦",
+          "cocoClass": "broccoli",
+          "exampleEn": "Every vegetable in my garden helps you grow!",
+          "exampleZh": "我菜园里的每一种蔬菜都能帮你长高！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-carrot",
+          "word": "carrot",
+          "variants": [
+            "carrot",
+            "carrots"
+          ],
+          "phonics": "car-rot",
+          "phonetic": "/ˈkærət/",
+          "meaningZh": "胡萝卜",
+          "category": "vegetable",
+          "emoji": "🥕",
+          "cocoClass": "carrot",
+          "exampleEn": "Look at this bright orange crunchy carrot!",
+          "exampleZh": "看这根亮橙色、脆脆的胡萝卜！",
+          "timestamp": 4.3,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-broccoli",
+          "word": "broccoli",
+          "variants": [
+            "broccoli"
+          ],
+          "phonics": "broc-co-li",
+          "phonetic": "/ˈbrɒkəli/",
+          "meaningZh": "西兰花",
+          "category": "vegetable",
+          "emoji": "🥦",
+          "cocoClass": "broccoli",
+          "exampleEn": "Little green broccoli looks like tiny trees!",
+          "exampleZh": "绿绿的小西兰花看起来像迷你小树！",
+          "timestamp": 8.5,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-cucumber",
+          "word": "cucumber",
+          "variants": [
+            "cucumber",
+            "cucumbers"
+          ],
+          "phonics": "cu-cum-ber",
+          "phonetic": "/ˈkjuːkʌmbə/",
+          "meaningZh": "黄瓜",
+          "category": "vegetable",
+          "emoji": "🥒",
+          "cocoClass": "carrot",
+          "exampleEn": "We have sweet green peas and a cool cucumber.",
+          "exampleZh": "我们还有甜甜的青豆和清爽的黄瓜。",
+          "timestamp": 12.7,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-pea",
+          "word": "pea",
+          "variants": [
+            "pea",
+            "peas"
+          ],
+          "phonics": "p-ea",
+          "phonetic": "/piː/",
+          "meaningZh": "青豆/豌豆",
+          "category": "vegetable",
+          "emoji": "🫛",
+          "cocoClass": "broccoli",
+          "exampleEn": "We have sweet green peas and a cool cucumber.",
+          "exampleZh": "我们还有甜甜的青豆和清爽的黄瓜。",
+          "timestamp": 12.7,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-tomato",
+          "word": "tomato",
+          "variants": [
+            "tomato",
+            "tomatoes"
+          ],
+          "phonics": "to-ma-to",
+          "phonetic": "/təˈmɑːtəʊ/",
+          "meaningZh": "西红柿",
+          "category": "vegetable",
+          "emoji": "🍅",
+          "cocoClass": "apple",
+          "exampleEn": "Let us add a red tomato and fresh green lettuce.",
+          "exampleZh": "我们再加一个红西红柿和新鲜绿生菜。",
+          "timestamp": 16.9,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-lettuce",
+          "word": "lettuce",
+          "variants": [
+            "lettuce"
+          ],
+          "phonics": "let-tuce",
+          "phonetic": "/ˈletɪs/",
+          "meaningZh": "生菜",
+          "category": "vegetable",
+          "emoji": "🥬",
+          "cocoClass": "broccoli",
+          "exampleEn": "Let us add a red tomato and fresh green lettuce.",
+          "exampleZh": "我们再加一个红西红柿和新鲜绿生菜。",
+          "timestamp": 16.9,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-potato",
+          "word": "potato",
+          "variants": [
+            "potato",
+            "potatoes"
+          ],
+          "phonics": "po-ta-to",
+          "phonetic": "/pəˈteɪtəʊ/",
+          "meaningZh": "土豆",
+          "category": "vegetable",
+          "emoji": "🥔",
+          "cocoClass": "apple",
+          "exampleEn": "Dig up a round potato and yellow sweet corn!",
+          "exampleZh": "挖出一个圆土豆和黄澄澄的甜玉米！",
+          "timestamp": 21.1,
+          "sentenceId": "s-6"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Grandpa Pig",
+          "avatar": "👴",
+          "en": "Every vegetable in my garden helps you grow!",
+          "zh": "我菜园里的每一种蔬菜都能帮你长高！",
+          "start": 0.0,
+          "end": 4.0,
+          "keywords": [
+            "vegetable",
+            "garden",
+            "grow"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Look at this bright orange crunchy carrot!",
+          "zh": "看这根亮橙色、脆脆的胡萝卜！",
+          "start": 4.3,
+          "end": 8.2,
+          "keywords": [
+            "orange",
+            "carrot",
+            "crunchy"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Little green broccoli looks like tiny trees!",
+          "zh": "绿绿的小西兰花看起来像迷你小树！",
+          "start": 8.5,
+          "end": 12.4,
+          "keywords": [
+            "broccoli"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "We have sweet green peas and a cool cucumber.",
+          "zh": "我们还有甜甜的青豆和清爽的黄瓜。",
+          "start": 12.7,
+          "end": 16.6,
+          "keywords": [
+            "cucumber",
+            "sweet",
+            "pea"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Let us add a red tomato and fresh green lettuce.",
+          "zh": "我们再加一个红西红柿和新鲜绿生菜。",
+          "start": 16.9,
+          "end": 20.8,
+          "keywords": [
+            "tomato",
+            "lettuce"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Dig up a round potato and yellow sweet corn!",
+          "zh": "挖出一个圆土豆和黄澄澄的甜玉米！",
+          "start": 21.1,
+          "end": 25.0,
+          "keywords": [
+            "potato",
+            "sweet",
+            "corn"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Mix them all together for a crunchy salad!",
+          "zh": "把它们拌在一起做一碗脆爽蔬菜沙拉！",
+          "start": 25.3,
+          "end": 29.2,
+          "keywords": [
+            "crunchy",
+            "mix",
+            "salad"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Yummy dino salad! Crunch, crunch, crunch!",
+          "zh": "美味恐龙沙拉！咔嚓、咔嚓、咔嚓！",
+          "start": 29.5,
+          "end": 33.1,
+          "keywords": [
+            "crunchy",
+            "salad",
+            "yummy"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-loves-veggies-q1",
+          "targetWord": "orange",
+          "promptEn": "Find the orange!",
+          "promptZh": "听声音，找出「橙子」！",
+          "audioText": "Give George a orange!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "broccoli",
+              "labelZh": "西兰花",
+              "emoji": "🥦",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "carrot",
+              "labelZh": "胡萝卜",
+              "emoji": "🥕",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-loves-veggies-q2",
+          "targetWord": "salad",
+          "promptEn": "Find the salad!",
+          "promptZh": "听声音，找出「沙拉」！",
+          "audioText": "Give George a salad!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "salad",
+              "labelZh": "沙拉",
+              "emoji": "🥗",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "lettuce",
+              "labelZh": "生菜",
+              "emoji": "🥬",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "broccoli",
+              "labelZh": "西兰花",
+              "emoji": "🥦",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-loves-veggies-q3",
+          "targetWord": "vegetable",
+          "promptEn": "Find the vegetable!",
+          "promptZh": "听声音，找出「蔬菜」！",
+          "audioText": "Give George a vegetable!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "vegetable",
+              "labelZh": "蔬菜",
+              "emoji": "🥦",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "salad",
+              "labelZh": "沙拉",
+              "emoji": "🥗",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "broccoli",
+              "labelZh": "西兰花",
+              "emoji": "🥦",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-loves-veggies-q4",
+          "targetWord": "carrot",
+          "promptEn": "Find the carrot!",
+          "promptZh": "听声音，找出「胡萝卜」！",
+          "audioText": "Give George a carrot!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "pea",
+              "labelZh": "青豆/豌豆",
+              "emoji": "🫛",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "carrot",
+              "labelZh": "胡萝卜",
+              "emoji": "🥕",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "tomato",
+              "labelZh": "西红柿",
+              "emoji": "🍅",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-fruitful-garden",
+      "order": 5,
+      "title": "Fruitful Adventures and Garden Wonders",
+      "titleZh": "爷爷的果园：丰收大冒险",
+      "youtubeId": "ofYExBLGoOY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ofYExBLGoOY",
+      "fallbackVideoUrl": "./media/ep-fruitful-garden.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "果园健康合集",
+      "themeCategory": "fruit_veg",
+      "coverEmoji": "🍎",
+      "welcomeSpeech": "Hello from Grandpa Pig's garden! Let's plant seeds and pick crunchy apples!",
+      "summaryZh": "走进猪爷爷的魔法果园，播种、浇水、采摘苹果梨子与玉米，体验自然健康饮食！",
+      "durationSec": 32.8,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "爷爷的果园",
+        "nameEn": "Grandpa's Orchard",
+        "themeColor": "#E3F6CC",
+        "accentColor": "#65A30D",
+        "borderColor": "#4D7C0F",
+        "icon": "🍎",
+        "sticker": {
+          "id": "sticker-harvest-basket",
+          "name": "丰收大果篮",
+          "emoji": "🧺"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Fill the Harvest Basket",
+        "titleZh": "装满丰收大果篮",
+        "steps": [
+          {
+            "id": "apple",
+            "labelEn": "apple",
+            "labelZh": "苹果",
+            "emoji": "🍎",
+            "instructionEn": "Pick a shiny red apple!"
+          },
+          {
+            "id": "pear",
+            "labelEn": "pear",
+            "labelZh": "梨子",
+            "emoji": "🍐",
+            "instructionEn": "Put in a juicy green pear!"
+          },
+          {
+            "id": "corn",
+            "labelEn": "corn",
+            "labelZh": "玉米",
+            "emoji": "🌽",
+            "instructionEn": "Add sweet yellow corn!"
+          },
+          {
+            "id": "grape",
+            "labelEn": "grape",
+            "labelZh": "葡萄",
+            "emoji": "🍇",
+            "instructionEn": "Add purple grapes!"
+          },
+          {
+            "id": "wash",
+            "labelEn": "wash",
+            "labelZh": "洗一洗",
+            "emoji": "💧",
+            "instructionEn": "Wash the fruit clean!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-fruit",
+          "word": "fruit",
+          "variants": [
+            "fruit",
+            "fruits",
+            "fruity"
+          ],
+          "phonics": "fr-uit",
+          "phonetic": "/fruːt/",
+          "meaningZh": "水果",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Give it sunshine and watch the fruit grow!",
+          "exampleZh": "晒晒太阳，看着果树慢慢长大结果！",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-apple",
+          "word": "apple",
+          "variants": [
+            "apple",
+            "apples"
+          ],
+          "phonics": "ap-ple",
+          "phonetic": "/ˈæpəl/",
+          "meaningZh": "苹果",
+          "category": "fruit",
+          "emoji": "🍎",
+          "cocoClass": "apple",
+          "exampleEn": "Pick a crunchy apple and a soft green pear.",
+          "exampleZh": "摘一个脆苹果和一个软软的绿梨子。",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-pear",
+          "word": "pear",
+          "variants": [
+            "pear",
+            "pears"
+          ],
+          "phonics": "p-ear",
+          "phonetic": "/peə/",
+          "meaningZh": "梨子",
+          "category": "fruit",
+          "emoji": "🍐",
+          "cocoClass": "apple",
+          "exampleEn": "Pick a crunchy apple and a soft green pear.",
+          "exampleZh": "摘一个脆苹果和一个软软的绿梨子。",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-grape",
+          "word": "grape",
+          "variants": [
+            "grape",
+            "grapes"
+          ],
+          "phonics": "gr-ape",
+          "phonetic": "/ɡreɪp/",
+          "meaningZh": "葡萄",
+          "category": "fruit",
+          "emoji": "🍇",
+          "cocoClass": "apple",
+          "exampleEn": "Put purple grapes and yellow corn in our basket.",
+          "exampleZh": "把紫葡萄和黄玉米装进我们的果篮里。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-orange",
+          "word": "orange",
+          "variants": [
+            "orange",
+            "oranges"
+          ],
+          "phonics": "or-ange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaningZh": "橙子",
+          "category": "fruit",
+          "emoji": "🍊",
+          "cocoClass": "orange",
+          "exampleEn": "Let us slice a juicy orange to share!",
+          "exampleZh": "让我们切一个多汁的橙子一起分享吧！",
+          "timestamp": 25.0,
+          "sentenceId": "s-7"
+        },
+        {
+          "id": "vocab-corn",
+          "word": "corn",
+          "variants": [
+            "corn"
+          ],
+          "phonics": "c-orn",
+          "phonetic": "/kɔːn/",
+          "meaningZh": "玉米",
+          "category": "vegetable",
+          "emoji": "🌽",
+          "cocoClass": "banana",
+          "exampleEn": "Put purple grapes and yellow corn in our basket.",
+          "exampleZh": "把紫葡萄和黄玉米装进我们的果篮里。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-seed",
+          "word": "seed",
+          "variants": [
+            "seed",
+            "seeds"
+          ],
+          "phonics": "s-eed",
+          "phonetic": "/siːd/",
+          "meaningZh": "种子",
+          "category": "ingredient",
+          "emoji": "🌱",
+          "cocoClass": "potted plant",
+          "exampleEn": "First, we plant a tiny seed in the ground.",
+          "exampleZh": "首先，我们把一粒小种子种进土里。",
+          "timestamp": 4.2,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-basket",
+          "word": "basket",
+          "variants": [
+            "basket",
+            "baskets"
+          ],
+          "phonics": "bas-ket",
+          "phonetic": "/ˈbɑːskɪt/",
+          "meaningZh": "果篮/野餐篮",
+          "category": "kitchen",
+          "emoji": "🧺",
+          "cocoClass": "bowl",
+          "exampleEn": "Put purple grapes and yellow corn in our basket.",
+          "exampleZh": "把紫葡萄和黄玉米装进我们的果篮里。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-grow",
+          "word": "grow",
+          "variants": [
+            "grow",
+            "grows",
+            "growing",
+            "grew"
+          ],
+          "phonics": "gr-ow",
+          "phonetic": "/ɡrəʊ/",
+          "meaningZh": "长大/种植",
+          "category": "verb",
+          "emoji": "🌿",
+          "cocoClass": "potted plant",
+          "exampleEn": "Give it sunshine and watch the fruit grow!",
+          "exampleZh": "晒晒太阳，看着果树慢慢长大结果！",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-pick",
+          "word": "pick",
+          "variants": [
+            "pick",
+            "picks",
+            "picking",
+            "picked"
+          ],
+          "phonics": "p-i-ck",
+          "phonetic": "/pɪk/",
+          "meaningZh": "采摘",
+          "category": "verb",
+          "emoji": "🤲",
+          "cocoClass": "apple",
+          "exampleEn": "Pick a crunchy apple and a soft green pear.",
+          "exampleZh": "摘一个脆苹果和一个软软的绿梨子。",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Grandpa Pig",
+          "avatar": "👴",
+          "en": "Welcome to my sunny garden full of wonders!",
+          "zh": "欢迎来到我充满惊喜的阳光果园！",
+          "start": 0.0,
+          "end": 3.9,
+          "keywords": [
+            "garden"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "First, we plant a tiny seed in the ground.",
+          "zh": "首先，我们把一粒小种子种进土里。",
+          "start": 4.2,
+          "end": 8.0,
+          "keywords": [
+            "seed"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "Grandpa Pig",
+          "avatar": "👴",
+          "en": "Give it sunshine and watch the fruit grow!",
+          "zh": "晒晒太阳，看着果树慢慢长大结果！",
+          "start": 8.3,
+          "end": 12.2,
+          "keywords": [
+            "grow",
+            "fruit"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Pick a crunchy apple and a soft green pear.",
+          "zh": "摘一个脆苹果和一个软软的绿梨子。",
+          "start": 12.5,
+          "end": 16.4,
+          "keywords": [
+            "crunchy",
+            "pick",
+            "apple",
+            "pear"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Put purple grapes and yellow corn in our basket.",
+          "zh": "把紫葡萄和黄玉米装进我们的果篮里。",
+          "start": 16.7,
+          "end": 20.6,
+          "keywords": [
+            "basket",
+            "grape",
+            "corn"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Always wash the fruit before we eat it.",
+          "zh": "吃之前一定要先把水果洗干净哦。",
+          "start": 20.9,
+          "end": 24.7,
+          "keywords": [
+            "wash",
+            "fruit",
+            "eat"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Let us slice a juicy orange to share!",
+          "zh": "让我们切一个多汁的橙子一起分享吧！",
+          "start": 25.0,
+          "end": 28.8,
+          "keywords": [
+            "orange",
+            "slice",
+            "share"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Garden fruit is sweet and super yummy!",
+          "zh": "果园里的水果又甜又超级美味！",
+          "start": 29.1,
+          "end": 32.8,
+          "keywords": [
+            "garden",
+            "sweet",
+            "fruit",
+            "yummy"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-fruitful-garden-q1",
+          "targetWord": "fruit",
+          "promptEn": "Find the fruit!",
+          "promptZh": "听声音，找出「水果」！",
+          "audioText": "Give George a fruit!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "pear",
+              "labelZh": "梨子",
+              "emoji": "🍐",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-fruitful-garden-q2",
+          "targetWord": "apple",
+          "promptEn": "Find the apple!",
+          "promptZh": "听声音，找出「苹果」！",
+          "audioText": "Give George a apple!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "basket",
+              "labelZh": "果篮/野餐篮",
+              "emoji": "🧺",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "apple",
+              "labelZh": "苹果",
+              "emoji": "🍎",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-fruitful-garden-q3",
+          "targetWord": "pear",
+          "promptEn": "Find the pear!",
+          "promptZh": "听声音，找出「梨子」！",
+          "audioText": "Give George a pear!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "pick",
+              "labelZh": "采摘",
+              "emoji": "🤲",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "pear",
+              "labelZh": "梨子",
+              "emoji": "🍐",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "seed",
+              "labelZh": "种子",
+              "emoji": "🌱",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-fruitful-garden-q4",
+          "targetWord": "grape",
+          "promptEn": "Find the grape!",
+          "promptZh": "听声音，找出「葡萄」！",
+          "audioText": "Give George a grape!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "grape",
+              "labelZh": "葡萄",
+              "emoji": "🍇",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "grow",
+              "labelZh": "长大/种植",
+              "emoji": "🌿",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-ice-cream",
+      "order": 6,
+      "title": "Peppa's Ice Cream Adventure",
+      "titleZh": "冰淇淋甜品屋：自制水果冰棒",
+      "youtubeId": "NXva1QeD1N8",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NXva1QeD1N8",
+      "fallbackVideoUrl": "./media/ep-ice-cream.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "甜品专题合集",
+      "themeCategory": "dessert",
+      "coverEmoji": "🍦",
+      "welcomeSpeech": "Yum! It is a sunny day for cold ice cream and fruity popsicles!",
+      "summaryZh": "夏天最爱的冰凉甜品合集！学习 ice cream、scoop、cone、popsicle 等快乐甜品词汇。",
+      "durationSec": 33.0,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "冰淇淋甜品屋",
+        "nameEn": "Ice Cream Shop",
+        "themeColor": "#EDE4FF",
+        "accentColor": "#9B6BFF",
+        "borderColor": "#7C4DFF",
+        "icon": "🍦",
+        "sticker": {
+          "id": "sticker-rainbow-icecream",
+          "name": "彩虹冰淇淋",
+          "emoji": "🍦"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Build an Ice Cream Cone",
+        "titleZh": "做彩虹冰淇淋甜筒",
+        "steps": [
+          {
+            "id": "cone",
+            "labelEn": "cone",
+            "labelZh": "甜筒",
+            "emoji": "🧇",
+            "instructionEn": "Hold a crispy cone!"
+          },
+          {
+            "id": "scoop",
+            "labelEn": "scoop",
+            "labelZh": "冰淇淋球",
+            "emoji": "🍨",
+            "instructionEn": "Add a cold scoop!"
+          },
+          {
+            "id": "strawberry",
+            "labelEn": "strawberry",
+            "labelZh": "草莓",
+            "emoji": "🍓",
+            "instructionEn": "Add a strawberry topping!"
+          },
+          {
+            "id": "cherry",
+            "labelEn": "cherry",
+            "labelZh": "樱桃",
+            "emoji": "🍒",
+            "instructionEn": "Put a cherry on top!"
+          },
+          {
+            "id": "sprinkle",
+            "labelEn": "sprinkle",
+            "labelZh": "撒彩糖",
+            "emoji": "✨",
+            "instructionEn": "Sprinkle rainbow sugar!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-ice-cream",
+          "word": "ice cream",
+          "variants": [
+            "ice cream",
+            "ice creams",
+            "icecream"
+          ],
+          "phonics": "ice-cream",
+          "phonetic": "/ˈaɪs kriːm/",
+          "meaningZh": "冰淇淋",
+          "category": "food",
+          "emoji": "🍦",
+          "cocoClass": "cake",
+          "exampleEn": "Ding dong! I want cold ice cream today!",
+          "exampleZh": "叮咚！今天我想吃冰凉凉的冰淇淋！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-cone",
+          "word": "cone",
+          "variants": [
+            "cone",
+            "cones"
+          ],
+          "phonics": "c-one",
+          "phonetic": "/kəʊn/",
+          "meaningZh": "甜筒",
+          "category": "food",
+          "emoji": "🧇",
+          "cocoClass": "cake",
+          "exampleEn": "Would you like a crunchy cone or a bowl?",
+          "exampleZh": "你想要脆脆的甜筒还是小碗呀？",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-strawberry",
+          "word": "strawberry",
+          "variants": [
+            "strawberry",
+            "strawberries"
+          ],
+          "phonics": "straw-ber-ry",
+          "phonetic": "/ˈstrɔːbəri/",
+          "meaningZh": "草莓",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Two big scoops of chocolate and strawberry!",
+          "exampleZh": "我要两大勺巧克力和草莓口味的！",
+          "timestamp": 8.2,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-chocolate",
+          "word": "chocolate",
+          "variants": [
+            "chocolate"
+          ],
+          "phonics": "choc-o-late",
+          "phonetic": "/ˈtʃɒklət/",
+          "meaningZh": "巧克力",
+          "category": "food",
+          "emoji": "🍫",
+          "cocoClass": "cake",
+          "exampleEn": "Two big scoops of chocolate and strawberry!",
+          "exampleZh": "我要两大勺巧克力和草莓口味的！",
+          "timestamp": 8.2,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-popsicle",
+          "word": "popsicle",
+          "variants": [
+            "popsicle",
+            "popsicles"
+          ],
+          "phonics": "pop-si-cle",
+          "phonetic": "/ˈpɒpsɪkəl/",
+          "meaningZh": "水果冰棒",
+          "category": "food",
+          "emoji": "🍭",
+          "cocoClass": "cake",
+          "exampleEn": "Let us make a sweet fruit popsicle too!",
+          "exampleZh": "我们再来做一根甜甜的水果冰棒吧！",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-fruit",
+          "word": "fruit",
+          "variants": [
+            "fruit",
+            "fruits",
+            "fruity"
+          ],
+          "phonics": "fr-uit",
+          "phonetic": "/fruːt/",
+          "meaningZh": "水果",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Let us make a sweet fruit popsicle too!",
+          "exampleZh": "我们再来做一根甜甜的水果冰棒吧！",
+          "timestamp": 12.5,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-banana",
+          "word": "banana",
+          "variants": [
+            "banana",
+            "bananas"
+          ],
+          "phonics": "ba-na-na",
+          "phonetic": "/bəˈnɑːnə/",
+          "meaningZh": "香蕉",
+          "category": "fruit",
+          "emoji": "🍌",
+          "cocoClass": "banana",
+          "exampleEn": "Pour cold orange juice and sliced banana inside.",
+          "exampleZh": "往里面倒冰橙汁和香蕉片。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-orange",
+          "word": "orange",
+          "variants": [
+            "orange",
+            "oranges"
+          ],
+          "phonics": "or-ange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaningZh": "橙子",
+          "category": "fruit",
+          "emoji": "🍊",
+          "cocoClass": "orange",
+          "exampleEn": "Pour cold orange juice and sliced banana inside.",
+          "exampleZh": "往里面倒冰橙汁和香蕉片。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-cherry",
+          "word": "cherry",
+          "variants": [
+            "cherry",
+            "cherries"
+          ],
+          "phonics": "cher-ry",
+          "phonetic": "/ˈtʃeri/",
+          "meaningZh": "樱桃",
+          "category": "fruit",
+          "emoji": "🍒",
+          "cocoClass": "apple",
+          "exampleEn": "Put a bright red cherry right on the top!",
+          "exampleZh": "在最上面放一颗亮晶晶的红樱桃！",
+          "timestamp": 21.0,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-juice",
+          "word": "juice",
+          "variants": [
+            "juice"
+          ],
+          "phonics": "j-ui-ce",
+          "phonetic": "/dʒuːs/",
+          "meaningZh": "果汁",
+          "category": "drink",
+          "emoji": "🧃",
+          "cocoClass": "cup",
+          "exampleEn": "Pour cold orange juice and sliced banana inside.",
+          "exampleZh": "往里面倒冰橙汁和香蕉片。",
+          "timestamp": 16.7,
+          "sentenceId": "s-5"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Ding dong! I want cold ice cream today!",
+          "zh": "叮咚！今天我想吃冰凉凉的冰淇淋！",
+          "start": 0.0,
+          "end": 3.8,
+          "keywords": [
+            "ice cream",
+            "cold"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Would you like a crunchy cone or a bowl?",
+          "zh": "你想要脆脆的甜筒还是小碗呀？",
+          "start": 4.1,
+          "end": 7.9,
+          "keywords": [
+            "crunchy",
+            "bowl",
+            "cone"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Two big scoops of chocolate and strawberry!",
+          "zh": "我要两大勺巧克力和草莓口味的！",
+          "start": 8.2,
+          "end": 12.2,
+          "keywords": [
+            "strawberry",
+            "chocolate",
+            "scoop"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Let us make a sweet fruit popsicle too!",
+          "zh": "我们再来做一根甜甜的水果冰棒吧！",
+          "start": 12.5,
+          "end": 16.4,
+          "keywords": [
+            "popsicle",
+            "sweet",
+            "fruit"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Pour cold orange juice and sliced banana inside.",
+          "zh": "往里面倒冰橙汁和香蕉片。",
+          "start": 16.7,
+          "end": 20.7,
+          "keywords": [
+            "banana",
+            "orange",
+            "slice",
+            "juice",
+            "cold"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Put a bright red cherry right on the top!",
+          "zh": "在最上面放一颗亮晶晶的红樱桃！",
+          "start": 21.0,
+          "end": 24.8,
+          "keywords": [
+            "cherry"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Now sprinkle lots of sweet rainbow sugar!",
+          "zh": "现在撒上好多甜甜的彩虹糖碎！",
+          "start": 25.1,
+          "end": 29.0,
+          "keywords": [
+            "sprinkle",
+            "sweet",
+            "sugar"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Cold, sweet, and yummy! Hooray for ice cream!",
+          "zh": "冰凉、香甜又好吃！冰淇淋万岁！",
+          "start": 29.3,
+          "end": 33.0,
+          "keywords": [
+            "ice cream",
+            "sweet",
+            "yummy",
+            "cold"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-ice-cream-q1",
+          "targetWord": "ice cream",
+          "promptEn": "Find the ice cream!",
+          "promptZh": "听声音，找出「冰淇淋」！",
+          "audioText": "Give George a ice cream!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "popsicle",
+              "labelZh": "水果冰棒",
+              "emoji": "🍭",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "ice cream",
+              "labelZh": "冰淇淋",
+              "emoji": "🍦",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-ice-cream-q2",
+          "targetWord": "cone",
+          "promptEn": "Find the cone!",
+          "promptZh": "听声音，找出「甜筒」！",
+          "audioText": "Give George a cone!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "chocolate",
+              "labelZh": "巧克力",
+              "emoji": "🍫",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "popsicle",
+              "labelZh": "水果冰棒",
+              "emoji": "🍭",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "cone",
+              "labelZh": "甜筒",
+              "emoji": "🧇",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-ice-cream-q3",
+          "targetWord": "strawberry",
+          "promptEn": "Find the strawberry!",
+          "promptZh": "听声音，找出「草莓」！",
+          "audioText": "Give George a strawberry!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "ice cream",
+              "labelZh": "冰淇淋",
+              "emoji": "🍦",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-ice-cream-q4",
+          "targetWord": "chocolate",
+          "promptEn": "Find the chocolate!",
+          "promptZh": "听声音，找出「巧克力」！",
+          "audioText": "Give George a chocolate!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "ice cream",
+              "labelZh": "冰淇淋",
+              "emoji": "🍦",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "chocolate",
+              "labelZh": "巧克力",
+              "emoji": "🍫",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-veg-hunt",
+      "order": 7,
+      "title": "Peppa's Fruit and Vegetable Hunt!",
+      "titleZh": "蔬果大寻宝（Peppa Pig Tales）",
+      "youtubeId": "CxsueKlBoiQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CxsueKlBoiQ",
+      "fallbackVideoUrl": "./media/ep-veg-hunt.mp4",
+      "seriesType": "tales_short",
+      "seriesLabelZh": "Tales 衍生短剧",
+      "themeCategory": "tales",
+      "coverEmoji": "🧺",
+      "welcomeSpeech": "Let's go on a fruit and vegetable hunt! Look closely and find them all!",
+      "summaryZh": "快节奏 Peppa Pig Tales 短剧！跟着佩奇在花园里寻宝，找出藏起来的每一种蔬果！",
+      "durationSec": 33.1,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "蔬果寻宝草地",
+        "nameEn": "Fruit & Veg Hunt",
+        "themeColor": "#D4F1FF",
+        "accentColor": "#0EA5E9",
+        "borderColor": "#0284C7",
+        "icon": "🧺",
+        "sticker": {
+          "id": "sticker-hunt-magnifier",
+          "name": "寻宝放大镜",
+          "emoji": "🔍"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Pack a Hunt Basket",
+        "titleZh": "装好寻宝野餐篮",
+        "steps": [
+          {
+            "id": "banana",
+            "labelEn": "banana",
+            "labelZh": "香蕉",
+            "emoji": "🍌",
+            "instructionEn": "Find a yellow banana!"
+          },
+          {
+            "id": "orange",
+            "labelEn": "orange",
+            "labelZh": "橙子",
+            "emoji": "🍊",
+            "instructionEn": "Spot a round orange!"
+          },
+          {
+            "id": "carrot",
+            "labelEn": "carrot",
+            "labelZh": "胡萝卜",
+            "emoji": "🥕",
+            "instructionEn": "Pull out a bright carrot!"
+          },
+          {
+            "id": "watermelon",
+            "labelEn": "watermelon",
+            "labelZh": "西瓜",
+            "emoji": "🍉",
+            "instructionEn": "Pack a juicy watermelon!"
+          },
+          {
+            "id": "basket",
+            "labelEn": "basket",
+            "labelZh": "果篮",
+            "emoji": "🧺",
+            "instructionEn": "Put them all in the basket!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-fruit",
+          "word": "fruit",
+          "variants": [
+            "fruit",
+            "fruits",
+            "fruity"
+          ],
+          "phonics": "fr-uit",
+          "phonetic": "/fruːt/",
+          "meaningZh": "水果",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Let us go on a fruit and vegetable hunt!",
+          "exampleZh": "我们一起去参加蔬果大寻宝吧！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-banana",
+          "word": "banana",
+          "variants": [
+            "banana",
+            "bananas"
+          ],
+          "phonics": "ba-na-na",
+          "phonetic": "/bəˈnɑːnə/",
+          "meaningZh": "香蕉",
+          "category": "fruit",
+          "emoji": "🍌",
+          "cocoClass": "banana",
+          "exampleEn": "Aha! I found a yellow banana by the tree!",
+          "exampleZh": "啊哈！我在树旁边找到一根黄香蕉！",
+          "timestamp": 8.1,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-orange",
+          "word": "orange",
+          "variants": [
+            "orange",
+            "oranges"
+          ],
+          "phonics": "or-ange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaningZh": "橙子",
+          "category": "fruit",
+          "emoji": "🍊",
+          "cocoClass": "orange",
+          "exampleEn": "Look under the leaf! A crunchy orange carrot!",
+          "exampleZh": "快看叶子下面！一根脆脆的橙胡萝卜！",
+          "timestamp": 12.3,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-strawberry",
+          "word": "strawberry",
+          "variants": [
+            "strawberry",
+            "strawberries"
+          ],
+          "phonics": "straw-ber-ry",
+          "phonetic": "/ˈstrɔːbəri/",
+          "meaningZh": "草莓",
+          "category": "fruit",
+          "emoji": "🍓",
+          "cocoClass": "apple",
+          "exampleEn": "Here is a round orange and a sweet strawberry!",
+          "exampleZh": "这里有一个圆橙子和一颗甜草莓！",
+          "timestamp": 16.6,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-watermelon",
+          "word": "watermelon",
+          "variants": [
+            "watermelon",
+            "watermelons"
+          ],
+          "phonics": "wa-ter-mel-on",
+          "phonetic": "/ˈwɔːtəmelən/",
+          "meaningZh": "西瓜",
+          "category": "fruit",
+          "emoji": "🍉",
+          "cocoClass": "apple",
+          "exampleEn": "And a huge juicy watermelon for our picnic!",
+          "exampleZh": "还有一只大大的多汁西瓜带去野餐！",
+          "timestamp": 25.1,
+          "sentenceId": "s-7"
+        },
+        {
+          "id": "vocab-vegetable",
+          "word": "vegetable",
+          "variants": [
+            "vegetable",
+            "vegetables",
+            "veggie",
+            "veggies"
+          ],
+          "phonics": "veg-e-ta-ble",
+          "phonetic": "/ˈvedʒtəbəl/",
+          "meaningZh": "蔬菜",
+          "category": "vegetable",
+          "emoji": "🥦",
+          "cocoClass": "broccoli",
+          "exampleEn": "Let us go on a fruit and vegetable hunt!",
+          "exampleZh": "我们一起去参加蔬果大寻宝吧！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-carrot",
+          "word": "carrot",
+          "variants": [
+            "carrot",
+            "carrots"
+          ],
+          "phonics": "car-rot",
+          "phonetic": "/ˈkærət/",
+          "meaningZh": "胡萝卜",
+          "category": "vegetable",
+          "emoji": "🥕",
+          "cocoClass": "carrot",
+          "exampleEn": "Look under the leaf! A crunchy orange carrot!",
+          "exampleZh": "快看叶子下面！一根脆脆的橙胡萝卜！",
+          "timestamp": 12.3,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-cucumber",
+          "word": "cucumber",
+          "variants": [
+            "cucumber",
+            "cucumbers"
+          ],
+          "phonics": "cu-cum-ber",
+          "phonetic": "/ˈkjuːkʌmbə/",
+          "meaningZh": "黄瓜",
+          "category": "vegetable",
+          "emoji": "🥒",
+          "cocoClass": "carrot",
+          "exampleEn": "Can you spot the green cucumber and red tomato?",
+          "exampleZh": "你能找到绿黄瓜和红西红柿吗？",
+          "timestamp": 20.8,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-tomato",
+          "word": "tomato",
+          "variants": [
+            "tomato",
+            "tomatoes"
+          ],
+          "phonics": "to-ma-to",
+          "phonetic": "/təˈmɑːtəʊ/",
+          "meaningZh": "西红柿",
+          "category": "vegetable",
+          "emoji": "🍅",
+          "cocoClass": "apple",
+          "exampleEn": "Can you spot the green cucumber and red tomato?",
+          "exampleZh": "你能找到绿黄瓜和红西红柿吗？",
+          "timestamp": 20.8,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-basket",
+          "word": "basket",
+          "variants": [
+            "basket",
+            "baskets"
+          ],
+          "phonics": "bas-ket",
+          "phonetic": "/ˈbɑːskɪt/",
+          "meaningZh": "果篮/野餐篮",
+          "category": "kitchen",
+          "emoji": "🧺",
+          "cocoClass": "bowl",
+          "exampleEn": "I have my big basket ready to pick!",
+          "exampleZh": "我准备好大篮子啦，出发采摘！",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Let us go on a fruit and vegetable hunt!",
+          "zh": "我们一起去参加蔬果大寻宝吧！",
+          "start": 0.0,
+          "end": 3.8,
+          "keywords": [
+            "vegetable",
+            "hunt",
+            "fruit"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "I have my big basket ready to pick!",
+          "zh": "我准备好大篮子啦，出发采摘！",
+          "start": 4.1,
+          "end": 7.8,
+          "keywords": [
+            "basket",
+            "pick"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Aha! I found a yellow banana by the tree!",
+          "zh": "啊哈！我在树旁边找到一根黄香蕉！",
+          "start": 8.1,
+          "end": 12.0,
+          "keywords": [
+            "banana"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Look under the leaf! A crunchy orange carrot!",
+          "zh": "快看叶子下面！一根脆脆的橙胡萝卜！",
+          "start": 12.3,
+          "end": 16.3,
+          "keywords": [
+            "orange",
+            "carrot",
+            "crunchy"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Here is a round orange and a sweet strawberry!",
+          "zh": "这里有一个圆橙子和一颗甜草莓！",
+          "start": 16.6,
+          "end": 20.5,
+          "keywords": [
+            "strawberry",
+            "orange",
+            "sweet"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Can you spot the green cucumber and red tomato?",
+          "zh": "你能找到绿黄瓜和红西红柿吗？",
+          "start": 20.8,
+          "end": 24.8,
+          "keywords": [
+            "cucumber",
+            "tomato"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "And a huge juicy watermelon for our picnic!",
+          "zh": "还有一只大大的多汁西瓜带去野餐！",
+          "start": 25.1,
+          "end": 29.0,
+          "keywords": [
+            "watermelon",
+            "picnic"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "We won the hunt! Time to eat yummy fruit!",
+          "zh": "寻宝成功！快吃美味的水果吧！",
+          "start": 29.3,
+          "end": 33.1,
+          "keywords": [
+            "hunt",
+            "fruit",
+            "eat",
+            "yummy"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-veg-hunt-q1",
+          "targetWord": "fruit",
+          "promptEn": "Find the fruit!",
+          "promptZh": "听声音，找出「水果」！",
+          "audioText": "Give George a fruit!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "fruit",
+              "labelZh": "水果",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "carrot",
+              "labelZh": "胡萝卜",
+              "emoji": "🥕",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-veg-hunt-q2",
+          "targetWord": "banana",
+          "promptEn": "Find the banana!",
+          "promptZh": "听声音，找出「香蕉」！",
+          "audioText": "Give George a banana!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "banana",
+              "labelZh": "香蕉",
+              "emoji": "🍌",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-veg-hunt-q3",
+          "targetWord": "orange",
+          "promptEn": "Find the orange!",
+          "promptZh": "听声音，找出「橙子」！",
+          "audioText": "Give George a orange!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "carrot",
+              "labelZh": "胡萝卜",
+              "emoji": "🥕",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "orange",
+              "labelZh": "橙子",
+              "emoji": "🍊",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "vegetable",
+              "labelZh": "蔬菜",
+              "emoji": "🥦",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-veg-hunt-q4",
+          "targetWord": "strawberry",
+          "promptEn": "Find the strawberry!",
+          "promptZh": "听声音，找出「草莓」！",
+          "audioText": "Give George a strawberry!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "tomato",
+              "labelZh": "西红柿",
+              "emoji": "🍅",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "strawberry",
+              "labelZh": "草莓",
+              "emoji": "🍓",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-3",
+              "word": "cucumber",
+              "labelZh": "黄瓜",
+              "emoji": "🥒",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    },
+    {
+      "id": "ep-making-pizza",
+      "order": 8,
+      "title": "Making Pizza with Peppa!",
+      "titleZh": "佩奇披萨店（Peppa Pig Tales）",
+      "youtubeId": "EF8tylW95Tw",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EF8tylW95Tw",
+      "fallbackVideoUrl": "./media/ep-making-pizza.mp4",
+      "seriesType": "tales_short",
+      "seriesLabelZh": "Tales 衍生短剧",
+      "themeCategory": "tales",
+      "coverEmoji": "🍕",
+      "welcomeSpeech": "Ding dong! Welcome to Peppa's pizza shop! Let's bake a yummy pizza!",
+      "summaryZh": "快节奏 Peppa Pig Tales 短剧！从撒面粉擀面团到抹番茄酱、撒芝士和烤披萨，边玩边学！",
+      "durationSec": 33.1,
+      "sourceMode": "sample",
+      "mapNode": {
+        "name": "佩奇披萨店",
+        "nameEn": "Pizza Shop",
+        "themeColor": "#FFE6D4",
+        "accentColor": "#F97316",
+        "borderColor": "#EA580C",
+        "icon": "🍕",
+        "sticker": {
+          "id": "sticker-super-pizza",
+          "name": "超级芝士披萨",
+          "emoji": "🍕"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Bake a Yummy Pizza",
+        "titleZh": "烤制超级芝士披萨",
+        "steps": [
+          {
+            "id": "flour",
+            "labelEn": "flour",
+            "labelZh": "面粉",
+            "emoji": "🌾",
+            "instructionEn": "Roll the dough with flour!"
+          },
+          {
+            "id": "tomato",
+            "labelEn": "tomato",
+            "labelZh": "番茄",
+            "emoji": "🍅",
+            "instructionEn": "Spread red tomato sauce!"
+          },
+          {
+            "id": "cheese",
+            "labelEn": "cheese",
+            "labelZh": "芝士",
+            "emoji": "🧀",
+            "instructionEn": "Sprinkle lots of cheese!"
+          },
+          {
+            "id": "mushroom",
+            "labelEn": "mushroom",
+            "labelZh": "蘑菇",
+            "emoji": "🍄",
+            "instructionEn": "Add little mushrooms on top!"
+          },
+          {
+            "id": "bake",
+            "labelEn": "bake",
+            "labelZh": "烘烤",
+            "emoji": "🔥",
+            "instructionEn": "Bake it hot in the oven!"
+          }
+        ]
+      },
+      "vocabulary": [
+        {
+          "id": "vocab-pizza",
+          "word": "pizza",
+          "variants": [
+            "pizza",
+            "pizzas"
+          ],
+          "phonics": "piz-za",
+          "phonetic": "/ˈpiːtsə/",
+          "meaningZh": "披萨",
+          "category": "food",
+          "emoji": "🍕",
+          "cocoClass": "pizza",
+          "exampleEn": "Welcome to Peppa's pizza shop! Let us bake!",
+          "exampleZh": "欢迎来到佩奇的披萨店！我们开始烤吧！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        },
+        {
+          "id": "vocab-cheese",
+          "word": "cheese",
+          "variants": [
+            "cheese"
+          ],
+          "phonics": "ch-ee-se",
+          "phonetic": "/tʃiːz/",
+          "meaningZh": "奶酪/芝士",
+          "category": "food",
+          "emoji": "🧀",
+          "cocoClass": "sandwich",
+          "exampleEn": "Now add lots of yummy yellow cheese on top!",
+          "exampleZh": "现在在上面撒好多美味的黄芝士！",
+          "timestamp": 12.6,
+          "sentenceId": "s-4"
+        },
+        {
+          "id": "vocab-tomato",
+          "word": "tomato",
+          "variants": [
+            "tomato",
+            "tomatoes"
+          ],
+          "phonics": "to-ma-to",
+          "phonetic": "/təˈmɑːtəʊ/",
+          "meaningZh": "西红柿",
+          "category": "vegetable",
+          "emoji": "🍅",
+          "cocoClass": "apple",
+          "exampleEn": "Spread red tomato sauce all over the pizza!",
+          "exampleZh": "把红红的番茄酱涂满整个披萨！",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-mushroom",
+          "word": "mushroom",
+          "variants": [
+            "mushroom",
+            "mushrooms"
+          ],
+          "phonics": "mush-room",
+          "phonetic": "/ˈmʌʃrʊm/",
+          "meaningZh": "蘑菇",
+          "category": "vegetable",
+          "emoji": "🍄",
+          "cocoClass": "broccoli",
+          "exampleEn": "I want little mushrooms and green broccoli.",
+          "exampleZh": "我想要小蘑菇和绿色的西兰花。",
+          "timestamp": 16.8,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-broccoli",
+          "word": "broccoli",
+          "variants": [
+            "broccoli"
+          ],
+          "phonics": "broc-co-li",
+          "phonetic": "/ˈbrɒkəli/",
+          "meaningZh": "西兰花",
+          "category": "vegetable",
+          "emoji": "🥦",
+          "cocoClass": "broccoli",
+          "exampleEn": "I want little mushrooms and green broccoli.",
+          "exampleZh": "我想要小蘑菇和绿色的西兰花。",
+          "timestamp": 16.8,
+          "sentenceId": "s-5"
+        },
+        {
+          "id": "vocab-flour",
+          "word": "flour",
+          "variants": [
+            "flour"
+          ],
+          "phonics": "fl-our",
+          "phonetic": "/ˈflaʊə/",
+          "meaningZh": "面粉",
+          "category": "ingredient",
+          "emoji": "🌾",
+          "cocoClass": "bowl",
+          "exampleEn": "Sprinkle some flour and roll the soft dough.",
+          "exampleZh": "撒上一点面粉，把软软的面团擀平。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-dough",
+          "word": "dough",
+          "variants": [
+            "dough"
+          ],
+          "phonics": "d-ough",
+          "phonetic": "/dəʊ/",
+          "meaningZh": "面团",
+          "category": "ingredient",
+          "emoji": "🥟",
+          "cocoClass": "pizza",
+          "exampleEn": "Sprinkle some flour and roll the soft dough.",
+          "exampleZh": "撒上一点面粉，把软软的面团擀平。",
+          "timestamp": 4.1,
+          "sentenceId": "s-2"
+        },
+        {
+          "id": "vocab-sauce",
+          "word": "sauce",
+          "variants": [
+            "sauce"
+          ],
+          "phonics": "s-au-ce",
+          "phonetic": "/sɔːs/",
+          "meaningZh": "酱汁",
+          "category": "ingredient",
+          "emoji": "🫙",
+          "cocoClass": "bowl",
+          "exampleEn": "Spread red tomato sauce all over the pizza!",
+          "exampleZh": "把红红的番茄酱涂满整个披萨！",
+          "timestamp": 8.3,
+          "sentenceId": "s-3"
+        },
+        {
+          "id": "vocab-oven",
+          "word": "oven",
+          "variants": [
+            "oven"
+          ],
+          "phonics": "ov-en",
+          "phonetic": "/ˈʌvən/",
+          "meaningZh": "烤箱",
+          "category": "kitchen",
+          "emoji": "🔥",
+          "cocoClass": "oven",
+          "exampleEn": "Bake the pizza carefully in the hot oven.",
+          "exampleZh": "小心地把披萨放进热烤箱里烘烤。",
+          "timestamp": 21.0,
+          "sentenceId": "s-6"
+        },
+        {
+          "id": "vocab-bake",
+          "word": "bake",
+          "variants": [
+            "bake",
+            "bakes",
+            "baking",
+            "baked"
+          ],
+          "phonics": "b-a-ke",
+          "phonetic": "/beɪk/",
+          "meaningZh": "烘烤",
+          "category": "verb",
+          "emoji": "👩‍🍳",
+          "cocoClass": "oven",
+          "exampleEn": "Welcome to Peppa's pizza shop! Let us bake!",
+          "exampleZh": "欢迎来到佩奇的披萨店！我们开始烤吧！",
+          "timestamp": 0.0,
+          "sentenceId": "s-1"
+        }
+      ],
+      "sentences": [
+        {
+          "id": "s-1",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Welcome to Peppa's pizza shop! Let us bake!",
+          "zh": "欢迎来到佩奇的披萨店！我们开始烤吧！",
+          "start": 0.0,
+          "end": 3.8,
+          "keywords": [
+            "pizza",
+            "bake"
+          ]
+        },
+        {
+          "id": "s-2",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Sprinkle some flour and roll the soft dough.",
+          "zh": "撒上一点面粉，把软软的面团擀平。",
+          "start": 4.1,
+          "end": 8.0,
+          "keywords": [
+            "sprinkle",
+            "roll",
+            "flour",
+            "dough"
+          ]
+        },
+        {
+          "id": "s-3",
+          "speaker": "George",
+          "avatar": "🦖",
+          "en": "Spread red tomato sauce all over the pizza!",
+          "zh": "把红红的番茄酱涂满整个披萨！",
+          "start": 8.3,
+          "end": 12.3,
+          "keywords": [
+            "tomato",
+            "pizza",
+            "sauce"
+          ]
+        },
+        {
+          "id": "s-4",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Now add lots of yummy yellow cheese on top!",
+          "zh": "现在在上面撒好多美味的黄芝士！",
+          "start": 12.6,
+          "end": 16.5,
+          "keywords": [
+            "cheese",
+            "yummy"
+          ]
+        },
+        {
+          "id": "s-5",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "I want little mushrooms and green broccoli.",
+          "zh": "我想要小蘑菇和绿色的西兰花。",
+          "start": 16.8,
+          "end": 20.7,
+          "keywords": [
+            "mushroom",
+            "broccoli"
+          ]
+        },
+        {
+          "id": "s-6",
+          "speaker": "Mummy Pig",
+          "avatar": "👩",
+          "en": "Bake the pizza carefully in the hot oven.",
+          "zh": "小心地把披萨放进热烤箱里烘烤。",
+          "start": 21.0,
+          "end": 24.9,
+          "keywords": [
+            "pizza",
+            "bake",
+            "oven",
+            "hot"
+          ]
+        },
+        {
+          "id": "s-7",
+          "speaker": "Daddy Pig",
+          "avatar": "👨",
+          "en": "Ding! Slice the hot pizza into big pieces!",
+          "zh": "叮！把热腾腾的披萨切成大大一块！",
+          "start": 25.2,
+          "end": 29.0,
+          "keywords": [
+            "slice",
+            "pizza",
+            "hot"
+          ]
+        },
+        {
+          "id": "s-8",
+          "speaker": "Peppa",
+          "avatar": "🐷",
+          "en": "Let us share this yummy pizza together!",
+          "zh": "让我们一起分享这块超级美味的披萨吧！",
+          "start": 29.3,
+          "end": 33.1,
+          "keywords": [
+            "share",
+            "pizza",
+            "yummy"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ep-making-pizza-q1",
+          "targetWord": "pizza",
+          "promptEn": "Find the pizza!",
+          "promptZh": "听声音，找出「披萨」！",
+          "audioText": "Give George a pizza!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "dough",
+              "labelZh": "面团",
+              "emoji": "🥟",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "broccoli",
+              "labelZh": "西兰花",
+              "emoji": "🥦",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "pizza",
+              "labelZh": "披萨",
+              "emoji": "🍕",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Hooray! Clever little piggy!"
+        },
+        {
+          "id": "ep-making-pizza-q2",
+          "targetWord": "cheese",
+          "promptEn": "Find the cheese!",
+          "promptZh": "听声音，找出「奶酪/芝士」！",
+          "audioText": "Give George a cheese!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "dough",
+              "labelZh": "面团",
+              "emoji": "🥟",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "tomato",
+              "labelZh": "西红柿",
+              "emoji": "🍅",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "cheese",
+              "labelZh": "奶酪/芝士",
+              "emoji": "🧀",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Yummy! Well done!"
+        },
+        {
+          "id": "ep-making-pizza-q3",
+          "targetWord": "tomato",
+          "promptEn": "Find the tomato!",
+          "promptZh": "听声音，找出「西红柿」！",
+          "audioText": "Give George a tomato!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "bake",
+              "labelZh": "烘烤",
+              "emoji": "👩‍🍳",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-2",
+              "word": "flour",
+              "labelZh": "面粉",
+              "emoji": "🌾",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "tomato",
+              "labelZh": "西红柿",
+              "emoji": "🍅",
+              "isCorrect": true
+            }
+          ],
+          "praiseEn": "Fantastic! Jump in a muddy puddle!"
+        },
+        {
+          "id": "ep-making-pizza-q4",
+          "targetWord": "mushroom",
+          "promptEn": "Find the mushroom!",
+          "promptZh": "听声音，找出「蘑菇」！",
+          "audioText": "Give George a mushroom!",
+          "options": [
+            {
+              "id": "opt-1",
+              "word": "mushroom",
+              "labelZh": "蘑菇",
+              "emoji": "🍄",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "word": "tomato",
+              "labelZh": "西红柿",
+              "emoji": "🍅",
+              "isCorrect": false
+            },
+            {
+              "id": "opt-3",
+              "word": "pizza",
+              "labelZh": "披萨",
+              "emoji": "🍕",
+              "isCorrect": false
+            }
+          ],
+          "praiseEn": "Brilliant job! You got it right!"
+        }
+      ]
+    }
+  ]
+}

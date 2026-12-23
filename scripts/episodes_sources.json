@@ -1,0 +1,325 @@
+{
+  "description": "《小猪佩奇》官方美食主题 YouTube 频道合集与 Peppa Pig Tales 短剧源配置表。运行 python3 scripts/prepare_data.py 即可自动抓取字幕并智能截取食物词密度最高的片段，或使用 --use-sample 快速生成离线课程。",
+  "episodes": [
+    {
+      "id": "ep-best-bites",
+      "order": 1,
+      "title": "Peppa's Best Bites: Food & Cooking Moments",
+      "titleZh": "美食总动员：佩奇美味合集",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7e1ZlxzmSmk",
+      "youtubeId": "7e1ZlxzmSmk",
+      "fallbackVideoUrl": "./media/ep-best-bites.mp4",
+      "seriesType": "channel_collection",
+      "seriesLabelZh": "官方美食专题",
+      "themeCategory": "cooking",
+      "maxSentences": 10,
+      "coverEmoji": "🍽️",
+      "welcomeSpeech": "Welcome to Peppa's Best Bites! Let's enjoy yummy food and cooking moments!",
+      "summaryZh": "官方 Peppa's Best Bites 美食专题频道入口，汇总烹饪、烘焙、餐厅与水果的精彩英语片段！",
+      "mapNode": {
+        "name": "佩奇美食城",
+        "nameEn": "Peppa's Best Bites",
+        "themeColor": "#FFE0EC",
+        "accentColor": "#FF6B9D",
+        "borderColor": "#E64A82",
+        "icon": "🍽️",
+        "sticker": {
+          "id": "sticker-golden-chef-hat",
+          "name": "金色小厨帽",
+          "emoji": "👨‍🍳"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Yummy Tasting Plate",
+        "titleZh": "搭配佩奇美食拼盘",
+        "steps": [
+          { "id": "bread", "labelEn": "bread", "labelZh": "面包", "emoji": "🍞", "instructionEn": "Put some soft bread on the plate!" },
+          { "id": "cheese", "labelEn": "cheese", "labelZh": "奶酪", "emoji": "🧀", "instructionEn": "Add yummy yellow cheese!" },
+          { "id": "strawberry", "labelEn": "strawberry", "labelZh": "草莓", "emoji": "🍓", "instructionEn": "Put a sweet strawberry next to it!" },
+          { "id": "pancake", "labelEn": "pancake", "labelZh": "煎饼", "emoji": "🥞", "instructionEn": "Add a golden hot pancake!" },
+          { "id": "juice", "labelEn": "juice", "labelZh": "果汁", "emoji": "🧃", "instructionEn": "Pour a cup of apple juice!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-cooking-baking",
+      "order": 2,
+      "title": "Peppa Loves Cooking and Baking!",
+      "titleZh": "佩奇的厨房：烘焙煎饼与蛋糕",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XXuImwS7of8",
+      "youtubeId": "XXuImwS7of8",
+      "fallbackVideoUrl": "./media/ep-cooking-baking.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "烘焙烹饪合集",
+      "themeCategory": "cooking",
+      "maxSentences": 10,
+      "coverEmoji": "🥞",
+      "welcomeSpeech": "Welcome to Peppa's kitchen! Let's bake cakes and flip yummy pancakes!",
+      "summaryZh": "包含做披萨、烤巧克力蛋糕、甩金色煎饼等经典厨房片段，轻松掌握核心烘焙动词！",
+      "mapNode": {
+        "name": "佩奇的厨房",
+        "nameEn": "Cooking & Baking",
+        "themeColor": "#FFF0C2",
+        "accentColor": "#F59E0B",
+        "borderColor": "#D97706",
+        "icon": "🥞",
+        "sticker": {
+          "id": "sticker-golden-pancake",
+          "name": "金色煎饼",
+          "emoji": "🥞"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Make Yummy Pancakes",
+        "titleZh": "跟着佩奇做煎饼",
+        "steps": [
+          { "id": "flour", "labelEn": "flour", "labelZh": "面粉", "emoji": "🌾", "instructionEn": "First, add some flour!" },
+          { "id": "egg", "labelEn": "egg", "labelZh": "鸡蛋", "emoji": "🥚", "instructionEn": "Next, crack an egg!" },
+          { "id": "milk", "labelEn": "milk", "labelZh": "牛奶", "emoji": "🥛", "instructionEn": "Now, pour the milk!" },
+          { "id": "mix", "labelEn": "mix", "labelZh": "搅拌", "emoji": "🥣", "instructionEn": "Mix, mix, mix the bowl!" },
+          { "id": "flip", "labelEn": "flip", "labelZh": "翻面", "emoji": "🍳", "instructionEn": "Flip the pancake up high!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-loves-fruit",
+      "order": 3,
+      "title": "Peppa Pig Loves Fruit",
+      "titleZh": "甜甜水果岛：黑莓与水果奶昔",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rsCychQ46LE",
+      "youtubeId": "rsCychQ46LE",
+      "fallbackVideoUrl": "./media/ep-loves-fruit.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "水果专题合集",
+      "themeCategory": "fruit_veg",
+      "maxSentences": 10,
+      "coverEmoji": "🍓",
+      "welcomeSpeech": "Hooray! Let's pick sweet strawberries, blackberries, and make a smoothie!",
+      "summaryZh": "一起认识黑莓、草莓、西瓜、樱桃和苹果，跟着佩奇打一杯酸甜好喝的水果奶昔！",
+      "mapNode": {
+        "name": "甜甜水果岛",
+        "nameEn": "Peppa Loves Fruit",
+        "themeColor": "#FFDCE8",
+        "accentColor": "#EC4899",
+        "borderColor": "#DB2777",
+        "icon": "🍓",
+        "sticker": {
+          "id": "sticker-rainbow-fruit-cup",
+          "name": "彩虹水果杯",
+          "emoji": "🍓"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Blend a Berry Smoothie",
+        "titleZh": "制作莓果奶昔",
+        "steps": [
+          { "id": "strawberry", "labelEn": "strawberry", "labelZh": "草莓", "emoji": "🍓", "instructionEn": "Add a red strawberry!" },
+          { "id": "blackberry", "labelEn": "blackberry", "labelZh": "黑莓", "emoji": "🫐", "instructionEn": "Drop in a sweet blackberry!" },
+          { "id": "banana", "labelEn": "banana", "labelZh": "香蕉", "emoji": "🍌", "instructionEn": "Add a yellow banana!" },
+          { "id": "milk", "labelEn": "milk", "labelZh": "牛奶", "emoji": "🥛", "instructionEn": "Pour in cold milk!" },
+          { "id": "mix", "labelEn": "mix", "labelZh": "搅拌", "emoji": "🥤", "instructionEn": "Blend the yummy smoothie!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-loves-veggies",
+      "order": 4,
+      "title": "Peppa Pig Loves Vegetables",
+      "titleZh": "健康蔬菜园：胡萝卜与青豆",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uZuCRHGxXes",
+      "youtubeId": "uZuCRHGxXes",
+      "fallbackVideoUrl": "./media/ep-loves-veggies.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "蔬菜专题合集",
+      "themeCategory": "fruit_veg",
+      "maxSentences": 10,
+      "coverEmoji": "🥕",
+      "welcomeSpeech": "Crunch, crunch! Vegetables like carrots and peas make us strong!",
+      "summaryZh": "乔治最喜欢的恐龙沙拉！学会胡萝卜、西兰花、黄瓜、青豆和土豆等健康蔬菜词汇。",
+      "mapNode": {
+        "name": "健康蔬菜园",
+        "nameEn": "Peppa Loves Veggies",
+        "themeColor": "#D6F5E3",
+        "accentColor": "#22C55E",
+        "borderColor": "#16A34A",
+        "icon": "🥕",
+        "sticker": {
+          "id": "sticker-dino-salad",
+          "name": "恐龙蔬菜碗",
+          "emoji": "🥦"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Dino Veggie Salad",
+        "titleZh": "做乔治的恐龙沙拉",
+        "steps": [
+          { "id": "lettuce", "labelEn": "lettuce", "labelZh": "生菜", "emoji": "🥬", "instructionEn": "Start with green lettuce!" },
+          { "id": "carrot", "labelEn": "carrot", "labelZh": "胡萝卜", "emoji": "🥕", "instructionEn": "Add crunchy orange carrots!" },
+          { "id": "cucumber", "labelEn": "cucumber", "labelZh": "黄瓜", "emoji": "🥒", "instructionEn": "Slice a cool cucumber!" },
+          { "id": "pea", "labelEn": "pea", "labelZh": "青豆", "emoji": "🫛", "instructionEn": "Sprinkle little green peas!" },
+          { "id": "tomato", "labelEn": "tomato", "labelZh": "西红柿", "emoji": "🍅", "instructionEn": "Top with a red tomato!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-fruitful-garden",
+      "order": 5,
+      "title": "Fruitful Adventures and Garden Wonders",
+      "titleZh": "爷爷的果园：丰收大冒险",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ofYExBLGoOY",
+      "youtubeId": "ofYExBLGoOY",
+      "fallbackVideoUrl": "./media/ep-fruitful-garden.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "果园健康合集",
+      "themeCategory": "fruit_veg",
+      "maxSentences": 10,
+      "coverEmoji": "🍎",
+      "welcomeSpeech": "Hello from Grandpa Pig's garden! Let's plant seeds and pick crunchy apples!",
+      "summaryZh": "走进猪爷爷的魔法果园，播种、浇水、采摘苹果梨子与玉米，体验自然健康饮食！",
+      "mapNode": {
+        "name": "爷爷的果园",
+        "nameEn": "Grandpa's Orchard",
+        "themeColor": "#E3F6CC",
+        "accentColor": "#65A30D",
+        "borderColor": "#4D7C0F",
+        "icon": "🍎",
+        "sticker": {
+          "id": "sticker-harvest-basket",
+          "name": "丰收大果篮",
+          "emoji": "🧺"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Fill the Harvest Basket",
+        "titleZh": "装满丰收大果篮",
+        "steps": [
+          { "id": "apple", "labelEn": "apple", "labelZh": "苹果", "emoji": "🍎", "instructionEn": "Pick a shiny red apple!" },
+          { "id": "pear", "labelEn": "pear", "labelZh": "梨子", "emoji": "🍐", "instructionEn": "Put in a juicy green pear!" },
+          { "id": "corn", "labelEn": "corn", "labelZh": "玉米", "emoji": "🌽", "instructionEn": "Add sweet yellow corn!" },
+          { "id": "grape", "labelEn": "grape", "labelZh": "葡萄", "emoji": "🍇", "instructionEn": "Add purple grapes!" },
+          { "id": "wash", "labelEn": "wash", "labelZh": "洗一洗", "emoji": "💧", "instructionEn": "Wash the fruit clean!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-ice-cream",
+      "order": 6,
+      "title": "Peppa's Ice Cream Adventure",
+      "titleZh": "冰淇淋甜品屋：自制水果冰棒",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NXva1QeD1N8",
+      "youtubeId": "NXva1QeD1N8",
+      "fallbackVideoUrl": "./media/ep-ice-cream.mp4",
+      "seriesType": "compilation",
+      "seriesLabelZh": "甜品专题合集",
+      "themeCategory": "dessert",
+      "maxSentences": 10,
+      "coverEmoji": "🍦",
+      "welcomeSpeech": "Yum! It is a sunny day for cold ice cream and fruity popsicles!",
+      "summaryZh": "夏天最爱的冰凉甜品合集！学习 ice cream、scoop、cone、popsicle 等快乐甜品词汇。",
+      "mapNode": {
+        "name": "冰淇淋甜品屋",
+        "nameEn": "Ice Cream Shop",
+        "themeColor": "#EDE4FF",
+        "accentColor": "#9B6BFF",
+        "borderColor": "#7C4DFF",
+        "icon": "🍦",
+        "sticker": {
+          "id": "sticker-rainbow-icecream",
+          "name": "彩虹冰淇淋",
+          "emoji": "🍦"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Build an Ice Cream Cone",
+        "titleZh": "做彩虹冰淇淋甜筒",
+        "steps": [
+          { "id": "cone", "labelEn": "cone", "labelZh": "甜筒", "emoji": "🧇", "instructionEn": "Hold a crispy cone!" },
+          { "id": "scoop", "labelEn": "scoop", "labelZh": "冰淇淋球", "emoji": "🍨", "instructionEn": "Add a cold scoop!" },
+          { "id": "strawberry", "labelEn": "strawberry", "labelZh": "草莓", "emoji": "🍓", "instructionEn": "Add a strawberry topping!" },
+          { "id": "cherry", "labelEn": "cherry", "labelZh": "樱桃", "emoji": "🍒", "instructionEn": "Put a cherry on top!" },
+          { "id": "sprinkle", "labelEn": "sprinkle", "labelZh": "撒彩糖", "emoji": "✨", "instructionEn": "Sprinkle rainbow sugar!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-veg-hunt",
+      "order": 7,
+      "title": "Peppa's Fruit and Vegetable Hunt!",
+      "titleZh": "蔬果大寻宝（Peppa Pig Tales）",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CxsueKlBoiQ",
+      "youtubeId": "CxsueKlBoiQ",
+      "fallbackVideoUrl": "./media/ep-veg-hunt.mp4",
+      "seriesType": "tales_short",
+      "seriesLabelZh": "Tales 衍生短剧",
+      "themeCategory": "tales",
+      "maxSentences": 10,
+      "coverEmoji": "🧺",
+      "welcomeSpeech": "Let's go on a fruit and vegetable hunt! Look closely and find them all!",
+      "summaryZh": "快节奏 Peppa Pig Tales 短剧！跟着佩奇在花园里寻宝，找出藏起来的每一种蔬果！",
+      "mapNode": {
+        "name": "蔬果寻宝草地",
+        "nameEn": "Fruit & Veg Hunt",
+        "themeColor": "#D4F1FF",
+        "accentColor": "#0EA5E9",
+        "borderColor": "#0284C7",
+        "icon": "🧺",
+        "sticker": {
+          "id": "sticker-hunt-magnifier",
+          "name": "寻宝放大镜",
+          "emoji": "🔍"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Pack a Hunt Basket",
+        "titleZh": "装好寻宝野餐篮",
+        "steps": [
+          { "id": "banana", "labelEn": "banana", "labelZh": "香蕉", "emoji": "🍌", "instructionEn": "Find a yellow banana!" },
+          { "id": "orange", "labelEn": "orange", "labelZh": "橙子", "emoji": "🍊", "instructionEn": "Spot a round orange!" },
+          { "id": "carrot", "labelEn": "carrot", "labelZh": "胡萝卜", "emoji": "🥕", "instructionEn": "Pull out a bright carrot!" },
+          { "id": "watermelon", "labelEn": "watermelon", "labelZh": "西瓜", "emoji": "🍉", "instructionEn": "Pack a juicy watermelon!" },
+          { "id": "basket", "labelEn": "basket", "labelZh": "果篮", "emoji": "🧺", "instructionEn": "Put them all in the basket!" }
+        ]
+      }
+    },
+    {
+      "id": "ep-making-pizza",
+      "order": 8,
+      "title": "Making Pizza with Peppa!",
+      "titleZh": "佩奇披萨店（Peppa Pig Tales）",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EF8tylW95Tw",
+      "youtubeId": "EF8tylW95Tw",
+      "fallbackVideoUrl": "./media/ep-making-pizza.mp4",
+      "seriesType": "tales_short",
+      "seriesLabelZh": "Tales 衍生短剧",
+      "themeCategory": "tales",
+      "maxSentences": 10,
+      "coverEmoji": "🍕",
+      "welcomeSpeech": "Ding dong! Welcome to Peppa's pizza shop! Let's bake a yummy pizza!",
+      "summaryZh": "快节奏 Peppa Pig Tales 短剧！从撒面粉擀面团到抹番茄酱、撒芝士和烤披萨，边玩边学！",
+      "mapNode": {
+        "name": "佩奇披萨店",
+        "nameEn": "Pizza Shop",
+        "themeColor": "#FFE6D4",
+        "accentColor": "#F97316",
+        "borderColor": "#EA580C",
+        "icon": "🍕",
+        "sticker": {
+          "id": "sticker-super-pizza",
+          "name": "超级芝士披萨",
+          "emoji": "🍕"
+        }
+      },
+      "cookingRecipe": {
+        "title": "Bake a Yummy Pizza",
+        "titleZh": "烤制超级芝士披萨",
+        "steps": [
+          { "id": "flour", "labelEn": "flour", "labelZh": "面粉", "emoji": "🌾", "instructionEn": "Roll the dough with flour!" },
+          { "id": "tomato", "labelEn": "tomato", "labelZh": "番茄", "emoji": "🍅", "instructionEn": "Spread red tomato sauce!" },
+          { "id": "cheese", "labelEn": "cheese", "labelZh": "芝士", "emoji": "🧀", "instructionEn": "Sprinkle lots of cheese!" },
+          { "id": "mushroom", "labelEn": "mushroom", "labelZh": "蘑菇", "emoji": "🍄", "instructionEn": "Add little mushrooms on top!" },
+          { "id": "bake", "labelEn": "bake", "labelZh": "烘烤", "emoji": "🔥", "instructionEn": "Bake it hot in the oven!" }
+        ]
+      }
+    }
+  ]
+}
